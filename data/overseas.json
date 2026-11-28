@@ -1,8 +1,20 @@
 {
-  "lastUpdated": "2026-11-28T00:57:45Z",
+  "lastUpdated": "2026-11-28T14:55:40Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
   "count": 30,
   "news": [
+    {
+      "title": "Odds On: Chance that Jensen Huang is ousted at Nvidia again this year at 7%",
+      "description": "“Odds On” is The Fly’s weekly series diving into the most interesting bets on events trading platforms like Polymarket, Kalshi, and Robinhood. S...",
+      "link": "https://markets.businessinsider.com/news/stocks/odds-on-chance-that-jensen-huang-is-ousted-at-nvidia-again-this-year-at-7-1036806550",
+      "press": "Markets Insider",
+      "pubDate": "2026-11-28T04:05:16+09:00",
+      "date": "2026-11-28",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
     {
       "title": "Injective Pushes SEC to Extend Tokenized Stocks to Orderbooks",
       "description": "Injective urges the SEC to extend its tokenized stock framework to on-chain orderbooks, arguing they match AMMs on investor protection.",
@@ -167,18 +179,6 @@
       "press": "Crypto News",
       "pubDate": "2026-11-24T02:52:17+09:00",
       "date": "2026-11-24",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
-      ]
-    },
-    {
-      "title": "OKXICE launches tokenized stock trading despite objections from 90% of firms",
-      "description": "OKXICE launches tokenized stock trading despite objections from 56 of 62 companies, with Coinbase, Robinhood and Strategy among its first listed assets.",
-      "link": "https://crypto.news/okxice-launches-tokenized-stock-trading-despite-objections-from-90-of-firms/",
-      "press": "Crypto News",
-      "pubDate": "2026-11-23T23:30:55+09:00",
-      "date": "2026-11-23",
       "category": "broker",
       "companies": [
         "Robinhood"
