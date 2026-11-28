@@ -1,8 +1,20 @@
 {
-  "lastUpdated": "2026-11-28T14:55:40Z",
+  "lastUpdated": "2026-11-28T23:15:00Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
   "count": 30,
   "news": [
+    {
+      "title": "Crypto VC funding: Rialto raises $5M as Tether backs Lemon",
+      "description": "Rialto raised $5 million from Robinhood and Tandem, Tether backed Argentina’s Lemon, and Cournot landed $5 million for its prediction market oracle.",
+      "link": "https://crypto.news/crypto-vc-funding-rialto-tether-lemon-cournot/",
+      "press": "Crypto News",
+      "pubDate": "2026-11-28T14:52:01+09:00",
+      "date": "2026-11-28",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
     {
       "title": "Odds On: Chance that Jensen Huang is ousted at Nvidia again this year at 7%",
       "description": "“Odds On” is The Fly’s weekly series diving into the most interesting bets on events trading platforms like Polymarket, Kalshi, and Robinhood. S...",
@@ -170,18 +182,6 @@
       "category": "market",
       "companies": [
         "거래소·규제"
-      ]
-    },
-    {
-      "title": "Robinhood adds its first actively managed ETF Stock Token",
-      "description": "Robinhood has launched its first Stock Token tied to an actively managed ETF, offering eligible users exposure to T. Rowe Price’s Technology ETF.",
-      "link": "https://crypto.news/robinhood-tteq-first-active-etf-stock-token/",
-      "press": "Crypto News",
-      "pubDate": "2026-11-24T02:52:17+09:00",
-      "date": "2026-11-24",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
       ]
     },
     {
