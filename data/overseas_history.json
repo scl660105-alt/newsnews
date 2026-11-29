@@ -1,9 +1,21 @@
 {
-  "lastUpdated": "2026-11-29T05:07:36Z",
+  "lastUpdated": "2026-11-29T14:54:46Z",
   "source": "GNews.io",
   "retentionDays": 60,
-  "count": 357,
+  "count": 358,
   "news": [
+    {
+      "title": "Morgan Stanley has an edge with Anthropic’s new millionaires",
+      "description": "The bank has spent years putting together a business that has made its E*Trade accounts the default for many shares owned by employees when a company lists.",
+      "link": "https://www.afr.com/companies/financial-services/morgan-stanley-has-an-edge-with-anthropic-s-new-millionaires-20261129-p61i63",
+      "press": "Australian Financial Review",
+      "pubDate": "2026-11-29T10:24:22+09:00",
+      "date": "2026-11-29",
+      "category": "broker",
+      "companies": [
+        "E*Trade"
+      ]
+    },
     {
       "title": "Crypto VC funding: Rialto raises $5M as Tether backs Lemon",
       "description": "Rialto raised $5 million from Robinhood and Tandem, Tether backed Argentina’s Lemon, and Cournot landed $5 million for its prediction market oracle.",

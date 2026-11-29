@@ -1,8 +1,20 @@
 {
-  "lastUpdated": "2026-11-29T05:07:36Z",
+  "lastUpdated": "2026-11-29T14:54:46Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
   "count": 30,
   "news": [
+    {
+      "title": "Morgan Stanley has an edge with Anthropic’s new millionaires",
+      "description": "The bank has spent years putting together a business that has made its E*Trade accounts the default for many shares owned by employees when a company lists.",
+      "link": "https://www.afr.com/companies/financial-services/morgan-stanley-has-an-edge-with-anthropic-s-new-millionaires-20261129-p61i63",
+      "press": "Australian Financial Review",
+      "pubDate": "2026-11-29T10:24:22+09:00",
+      "date": "2026-11-29",
+      "category": "broker",
+      "companies": [
+        "E*Trade"
+      ]
+    },
     {
       "title": "Crypto VC funding: Rialto raises $5M as Tether backs Lemon",
       "description": "Rialto raised $5 million from Robinhood and Tandem, Tether backed Argentina’s Lemon, and Cournot landed $5 million for its prediction market oracle.",
@@ -154,18 +166,6 @@
       "link": "https://decrypt.co/resources/what-is-pons-the-robinhood-chain-meme-coin-launchpad-explained",
       "press": "Decrypt",
       "pubDate": "2026-11-25T02:45:22+09:00",
-      "date": "2026-11-25",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
-      ]
-    },
-    {
-      "title": "Chain Trading Platform With Non",
-      "description": "Byrrgis has announced the full public launch of its non-custodial cryptocurrency trading platform, adding Robinhood Chain support, cross-chain swaps, real-time token ratings and expanded portfolio management features.",
-      "link": "https://u.today/byrrgis-launches-multi-chain-trading-platform-with-non-custodial-wallet-integration",
-      "press": "U.Today",
-      "pubDate": "2026-11-25T01:00:00+09:00",
       "date": "2026-11-25",
       "category": "broker",
       "companies": [
