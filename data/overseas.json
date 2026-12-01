@@ -1,8 +1,57 @@
 {
-  "lastUpdated": "2026-11-30T18:05:32Z",
+  "lastUpdated": "2026-12-01T13:47:35Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
-  "count": 29,
+  "count": 28,
   "news": [
+    {
+      "title": "Robinhood to Launch Weekend Stock and ETF Trading",
+      "description": "Robinhood plans weekend stock and ETF trading from January 2027, running Friday 8 p.m. ET to Monday 4 a.m. ET through Bruce Markets.",
+      "link": "https://coingape.com/robinhood-to-launch-stock-and-etf-trading-on-weekends-starting-january-2027/",
+      "press": "CoinGape",
+      "pubDate": "2026-12-01T10:07:52+09:00",
+      "date": "2026-12-01",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
+    {
+      "title": "Novant emergency room on Robinhood Road gets OK from NC",
+      "description": "The location was once home to Paul's Fine Italian Dining, which closed in July 2020 after 32 years in business.",
+      "link": "https://journalnow.com/news/local/business/health-care/article_3891ac8d-d7bb-4074-8224-e79bf4dfad16.html",
+      "press": "Winston-Salem Journal",
+      "pubDate": "2026-12-01T04:35:00+09:00",
+      "date": "2026-12-01",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
+    {
+      "title": "Novant emergency room on Robinhood Road gets OK from NC",
+      "description": "The location was once home to Paul's Fine Italian Dining, which closed in July 2020 after 32 years in business.",
+      "link": "https://greensboro.com/news/local/business/health-care/article_aa97b9c9-7eac-565d-b267-8c6b5b2eca44.html",
+      "press": "Greensboro News & Record",
+      "pubDate": "2026-12-01T04:35:00+09:00",
+      "date": "2026-12-01",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
+    {
+      "title": "Bitget's Reality Surpasses Robinhood Among Top Tokenized Stock Issuers With $200 Million in AUM",
+      "description": "Reality, a tokenized equities platform within the Bitget ecosystem, has surpassed Robinhood to rank among the five largest issuers of tokenized stocks by assets under management, with its on-chain market capitalization reaching $200 million.",
+      "link": "https://u.today/bitgets-reality-surpasses-robinhood-among-top-tokenized-stock-issuers-with-200-million-in-aum",
+      "press": "U.Today",
+      "pubDate": "2026-11-30T23:00:00+09:00",
+      "date": "2026-11-30",
+      "category": "broker",
+      "companies": [
+        "Robinhood",
+        "업계테마"
+      ]
+    },
     {
       "title": "Motley Fool: A growing brokerage",
       "description": "Brokerage shares of Charles Schwab (NYSE: SCHW) were recently down 18% from their 52-week high, presenting an intriguing opportunity for long-term investors. Schwab has been a solid grower, averaging annual gains of 12% over the past decade and 15% over the past 15 years.",
@@ -103,18 +152,6 @@
       ]
     },
     {
-      "title": "Webull Canada Announces Integration with TradingView",
-      "description": "Webull Canada customers will be able to access TradingView's advanced charting and execute trades with their Webull accounts directly from the TradingView",
-      "link": "https://www.thewhig.com/press-releases/pr-newswire/webull-canada-announces-integration-with-tradingview/",
-      "press": "The Kingston Whig-Standard",
-      "pubDate": "2026-11-25T23:06:35+09:00",
-      "date": "2026-11-25",
-      "category": "broker",
-      "companies": [
-        "Webull"
-      ]
-    },
-    {
       "title": "AI Trading in India Promises Smarter Investment Bets-At a Steep New Risk",
       "description": "AI-powered stock discovery tools are minimising the effort involved in research. However, building a financial chatbot comes with a significant challenge",
       "link": "https://analyticsindiamag.com/ai-features/ai-trading-in-india-promises-smarter-investment-betsat-a-steep-new-risk",
@@ -136,42 +173,6 @@
       "category": "market",
       "companies": [
         "거래소·규제"
-      ]
-    },
-    {
-      "title": "Robinhood initiated with an Outperform at Wedbush",
-      "description": "Wedbush analyst Moshe Katri initiated coverage of Robinhood (HOOD) with an Outperform rating and $80 price target The firm started coverage of ...",
-      "link": "https://markets.businessinsider.com/news/stocks/robinhood-initiated-with-an-outperform-at-wedbush-1036798102",
-      "press": "Markets Insider",
-      "pubDate": "2026-11-25T08:35:40+09:00",
-      "date": "2026-11-25",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
-      ]
-    },
-    {
-      "title": "Financials Up on Hopes Speculative Bust is Slowing - Financials Roundup",
-      "description": "Shares of banks and other financial institutions rose amid hopes that a speculative bust in the stock market was slowing. Shares of Robinhood fell sharply amid fears that many of the young day traders...",
-      "link": "https://www.marketscreener.com/news/financials-up-on-hopes-speculative-bust-is-slowing-financials-roundup-ce7851dbdc8ff624",
-      "press": "MarketScreener",
-      "pubDate": "2026-11-25T08:02:17+09:00",
-      "date": "2026-11-25",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
-      ]
-    },
-    {
-      "title": "Rialto Raises $5 Million From Tandem by Offchain and Robinhood to Build Onchain Capital Markets",
-      "description": "Strategic seed investment will support Rialto’s development of an onchain spot exchange for crypto, equities, ETFs, commodities and more, laying the foundation for a new programmable economy",
-      "link": "https://www.manilatimes.net/2026/11/25/tmt-newswire/globenewswire/rialto-raises-5-million-from-tandem-by-offchain-and-robinhood-to-build-onchain-capital-markets/2477509",
-      "press": "The Manila Times",
-      "pubDate": "2026-11-25T03:11:31+09:00",
-      "date": "2026-11-25",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
       ]
     },
     {
@@ -337,18 +338,6 @@
       "press": "Crypto Breaking News",
       "pubDate": "2026-11-12T04:30:03+09:00",
       "date": "2026-11-12",
-      "category": "theme",
-      "companies": [
-        "업계테마"
-      ]
-    },
-    {
-      "title": "Kimber Digital Securities Secures SEC Registration for Tokenized Stocks",
-      "description": "Plume affiliate Kimber Digital Securities secures SEC broker-dealer registration as it prepares to offer tokenized US stocks, ETFs and bonds in self-custodial wallets.",
-      "link": "https://cointelegraph.com/news/kimber-digital-securities-broker-dealer-tokenization",
-      "press": "Cointelegraph",
-      "pubDate": "2026-11-11T05:26:02+09:00",
-      "date": "2026-11-11",
       "category": "theme",
       "companies": [
         "업계테마"
