@@ -1,8 +1,69 @@
 {
-  "lastUpdated": "2026-12-02T14:47:41Z",
+  "lastUpdated": "2026-12-03T19:14:17Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
-  "count": 30,
+  "count": 29,
   "news": [
+    {
+      "title": "Azim Premji's Investment Firm Goes Big on Hardware, AI With New $1.5 Bn Fund V",
+      "description": "The firm’s portfolio includes companies such as Databricks, Moderna, Anaplan, Robinhood, Coupa, Cohesity, Baseten, Poolside, and BigHat Biosciences.",
+      "link": "https://analyticsindiamag.com/ai-news/azim-premjis-investment-firm-announces-15-bn-fund-to-back-ai-semiconductors-and-robotics-startups",
+      "press": "Analytics India Magazine",
+      "pubDate": "2026-12-03T15:03:46+09:00",
+      "date": "2026-12-03",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
+    {
+      "title": "Wall Street's 23-Hour Trading Revolution Has One Big Winner, And It's Not You",
+      "description": "23-hour U.S. equity trading could benefit Interactive Brokers, while QQQ returned 1,739% overnight versus a 54.4% regular-hours loss before costs.",
+      "link": "https://seekingalpha.com/article/4974234-wall-streets-23-hour-trading-revolution-has-one-big-winner-and-its-not-you",
+      "press": "Seeking Alpha",
+      "pubDate": "2026-12-03T08:51:01+09:00",
+      "date": "2026-12-03",
+      "category": "broker",
+      "companies": [
+        "Interactive Brokers"
+      ]
+    },
+    {
+      "title": "Fight over tokenized stocks heats up as AMC asks SEC to require opt-in process",
+      "description": "The largest U.S. movie theater chain, which previously pushed back on Robinhood's tokenized listing of its stock without its consent, wants the SEC to require company approval",
+      "link": "https://fortune.com/2026/12/02/tokenized-stocks-fight-amc-sec-opt-in-process/",
+      "press": "Fortune",
+      "pubDate": "2026-12-03T02:20:12+09:00",
+      "date": "2026-12-03",
+      "category": "broker",
+      "companies": [
+        "Robinhood",
+        "업계테마"
+      ]
+    },
+    {
+      "title": "Kommunitas Moves to Robinhood Chain to Power Its Next Generation",
+      "description": "Kommunitas Moves to Robinhood Chain to Power Its Next Generation",
+      "link": "https://www.manilatimes.net/2026/12/02/tmt-newswire/globenewswire/kommunitas-moves-to-robinhood-chain-to-power-its-next-generation/2481835",
+      "press": "The Manila Times",
+      "pubDate": "2026-12-02T18:03:25+09:00",
+      "date": "2026-12-02",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
+    {
+      "title": "AMC CEO urges SEC to require company approval for tokenized stock trading",
+      "description": "AMC CEO Adam Aron has urged the SEC to require written issuer consent for tokenized stocks and introduce stronger safeguards for companies and investors.",
+      "link": "https://crypto.news/amc-ceo-urges-sec-to-require-company-approval-for-tokenized-stock-trading/",
+      "press": "Crypto News",
+      "pubDate": "2026-12-02T16:23:36+09:00",
+      "date": "2026-12-02",
+      "category": "theme",
+      "companies": [
+        "업계테마"
+      ]
+    },
     {
       "title": "CFTC Names Participants for the Dec.15 Talks on 24/7 US Trading",
       "description": "The CFTC names Coinbase, Robinhood, Goldman Sachs, and CME for its Dec. 15 roundtable on bringing 24/7 trading to US derivatives markets.",
@@ -86,55 +147,6 @@
       "category": "broker",
       "companies": [
         "Webull"
-      ]
-    },
-    {
-      "title": "5 Charles Schwab Benefits You Should Know About",
-      "description": "You may use Charles Schwab to invest or save for retirement, but these five lesser-known benefits could help you make more of your money.",
-      "link": "https://www.kiplinger.com/personal-finance/charles-schwab-benefits-you-might-be-missing",
-      "press": "Kiplinger",
-      "pubDate": "2026-12-01T23:25:00+09:00",
-      "date": "2026-12-01",
-      "category": "broker",
-      "companies": [
-        "Charles Schwab",
-        "Schwab"
-      ]
-    },
-    {
-      "title": "Bitcoin Price Climbs Near $61,000 As Strategy Jumps",
-      "description": "The bitcoin price climbed near $61,000 Tuesday as Strategy, Coinbase and Robinhood rallied premarket after Strategy's MSCI exit took effect.",
-      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-61000-strategy-msci",
-      "press": "Bitcoin Magazine",
-      "pubDate": "2026-12-01T22:23:57+09:00",
-      "date": "2026-12-01",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
-      ]
-    },
-    {
-      "title": "Reality Overtakes Robinhood to Become Top Five Tokenized Stock Issuer With $200M AUM",
-      "description": "Bitget-backed Reality has overtaken Robinhood to enter the top five tokenized stock issuers, with its circulating asset market capitalization reaching $200 million.",
-      "link": "https://coingape.com/reality-overtakes-robinhood-to-become-top-five-tokenized-stock-issuer-with-200m-aum/",
-      "press": "CoinGape",
-      "pubDate": "2026-12-01T20:35:57+09:00",
-      "date": "2026-12-01",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
-      ]
-    },
-    {
-      "title": "Robinhood to Launch Weekend Stock and ETF Trading",
-      "description": "Robinhood plans weekend stock and ETF trading from January 2027, running Friday 8 p.m. ET to Monday 4 a.m. ET through Bruce Markets.",
-      "link": "https://coingape.com/robinhood-to-launch-stock-and-etf-trading-on-weekends-starting-january-2027/",
-      "press": "CoinGape",
-      "pubDate": "2026-12-01T10:07:52+09:00",
-      "date": "2026-12-01",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
       ]
     },
     {
@@ -336,30 +348,6 @@
       "press": "Livemint",
       "pubDate": "2026-11-16T14:16:43+09:00",
       "date": "2026-11-16",
-      "category": "theme",
-      "companies": [
-        "업계테마"
-      ]
-    },
-    {
-      "title": "Exclusive: Canton Strategic CEO warns MEV could raise costs for tokenized stock traders",
-      "description": "Canton Strategic CEO Mark Wendland warns that MEV and validator tips can raise trading costs as issuers choose blockchains for tokenized stocks.",
-      "link": "https://crypto.news/canton-strategic-ceo-mev-tokenized-stock-costs/",
-      "press": "Crypto News",
-      "pubDate": "2026-11-13T16:48:16+09:00",
-      "date": "2026-11-13",
-      "category": "theme",
-      "companies": [
-        "업계테마"
-      ]
-    },
-    {
-      "title": "OKX ICE Advances Tokenized Stocks as Blue-Chip Demand Rises",
-      "description": "OKX and Intercontinental Exchange (ICE) are preparing to launch OKXICE, a tokenized stock trading venue, on Nov. 23—despite objections from 67 public",
-      "link": "https://www.cryptobreaking.com/okx-ice-advances-tokenized-stocks/",
-      "press": "Crypto Breaking News",
-      "pubDate": "2026-11-12T04:30:03+09:00",
-      "date": "2026-11-12",
       "category": "theme",
       "companies": [
         "업계테마"
