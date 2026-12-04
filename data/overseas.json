@@ -1,8 +1,20 @@
 {
-  "lastUpdated": "2026-12-03T19:14:17Z",
+  "lastUpdated": "2026-12-04T12:33:12Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
   "count": 29,
   "news": [
+    {
+      "title": "Coinbase backs off 9% as bitcoin selloff deepens amid AI-driven encryption fears",
+      "description": "Coinbase stock fell 9% to $98.17 after a nearly 22% loss over the prior month before today's session; Robinhood dropped 6% and XLF lost almost 2%.",
+      "link": "https://seekingalpha.com/news/4679185-coinbase-backs-off-9-as-bitcoin-selloff-deepens-amid-ai-driven-encryption-fears",
+      "press": "Seeking Alpha",
+      "pubDate": "2026-12-04T00:08:24+09:00",
+      "date": "2026-12-04",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
     {
       "title": "Azim Premji's Investment Firm Goes Big on Hardware, AI With New $1.5 Bn Fund V",
       "description": "The firm’s portfolio includes companies such as Databricks, Moderna, Anaplan, Robinhood, Coupa, Cohesity, Baseten, Poolside, and BigHat Biosciences.",
@@ -29,7 +41,7 @@
     },
     {
       "title": "Fight over tokenized stocks heats up as AMC asks SEC to require opt-in process",
-      "description": "The largest U.S. movie theater chain, which previously pushed back on Robinhood's tokenized listing of its stock without its consent, wants the SEC to require company approval",
+      "description": "The largest U.S. movie theater chain, which previously pushed back on Robinhood’s tokenized listing of its stock without its consent, wants the SEC to require company approval.",
       "link": "https://fortune.com/2026/12/02/tokenized-stocks-fight-amc-sec-opt-in-process/",
       "press": "Fortune",
       "pubDate": "2026-12-03T02:20:12+09:00",
@@ -135,18 +147,6 @@
       "category": "broker",
       "companies": [
         "Robinhood"
-      ]
-    },
-    {
-      "title": "Webull to Introduce 24/7 Equities Trading",
-      "description": "New weekend trading session will allow Webull clients to trade select equities in response to news and market-moving events that occur outside of regular trading hours",
-      "link": "https://www.manilatimes.net/2026/12/01/tmt-newswire/pr-newswire/webull-to-introduce-247-equities-trading/2481292",
-      "press": "The Manila Times",
-      "pubDate": "2026-12-01T23:33:10+09:00",
-      "date": "2026-12-01",
-      "category": "broker",
-      "companies": [
-        "Webull"
       ]
     },
     {
