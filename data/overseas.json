@@ -1,8 +1,20 @@
 {
-  "lastUpdated": "2026-12-07T05:47:34Z",
+  "lastUpdated": "2026-12-07T18:11:51Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
   "count": 29,
   "news": [
+    {
+      "title": "Round-the-clock trading looms, bringing headaches and opportunities",
+      "description": "Round-the-clock trading for stocks will begin soon, enabling quicker investor reactions to news outside market hours. While some exchanges support this shift, many financial institutions remain skeptical about its practicality. Analysts predict various challenges, including decreased liquidity and increased volatility during the overnight trading session. Concurrently, retail brokers like Robinhood have provided round-the-clock trading since 2023 using alternative systems. Overall, the transition may affect market dynamics significantly, albeit gradually.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/round-the-clock-trading-looms-bringing-headaches-and-opportunities/articleshow/136512349.cms",
+      "press": "The Economic Times",
+      "pubDate": "2026-12-07T11:08:00+09:00",
+      "date": "2026-12-07",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
     {
       "title": "Coinbase backs off 9% as bitcoin selloff deepens amid AI-driven encryption fears",
       "description": "Coinbase stock fell 9% to $98.17 after a nearly 22% loss over the prior month before today's session; Robinhood dropped 6% and XLF lost almost 2%.",
@@ -132,18 +144,6 @@
       "press": "Entrepreneur",
       "pubDate": "2026-12-02T00:30:00+09:00",
       "date": "2026-12-02",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
-      ]
-    },
-    {
-      "title": "Robinhood, Coinbase Surge As Bitcoin Dodges Anthropic Bullet",
-      "description": "Robinhood Markets and Coinbase were among top S&P 500 winners on relief that Anthropic's cryptography breakthrough won't imperil bitcoin.",
-      "link": "https://www.investors.com/news/robinhood-markets-coinbase-bitcoin-price-anthropic-cryptography/",
-      "press": "Investor's Business Daily",
-      "pubDate": "2026-12-01T23:37:30+09:00",
-      "date": "2026-12-01",
       "category": "broker",
       "companies": [
         "Robinhood"
