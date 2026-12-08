@@ -1,15 +1,128 @@
 {
-  "lastUpdated": "2026-12-07T18:11:51Z",
+  "lastUpdated": "2026-12-08T09:28:34Z",
   "source": "GNews.io",
   "retentionDays": 60,
-  "count": 322,
+  "count": 313,
   "news": [
+    {
+      "title": "Your trading app already offers 24-hour trading, but it's not the same as Wall Street's new 23-hour session. Here's the difference",
+      "description": "23-hour stock trading has begun with Nasdaq and four other U.S. exchanges moving to a 23/5 schedule from December 6. The change adds overnight exchange trading from 9 p.m. to around 4 a.m. ET. Robinhood, Schwab and Webull already offer separate overnight services. Investors must check broker access, eligible stocks, trading prices and settlement rules before placing orders.",
+      "link": "https://economictimes.indiatimes.com/world/business/your-trading-app-already-offers-24-hour-trading-but-its-not-the-same-as-wall-streets-new-23-hour-session-heres-the-difference/articleshow/136536396.cms",
+      "press": "The Economic Times",
+      "pubDate": "2026-12-08T03:30:00+09:00",
+      "date": "2026-12-08",
+      "category": "broker",
+      "companies": [
+        "Schwab",
+        "Robinhood",
+        "Webull",
+        "업계테마",
+        "거래소·규제"
+      ]
+    },
+    {
+      "title": "Interactive Brokers Adds US Exchange Routing to Overnight Trading, Enhancing Liquidity for 24/5 Stock Trading",
+      "description": "GREENWICH, Conn. -- Interactive Brokers (Nasdaq: IBKR), an automated global broker, today announced that it has added routing to US stock exchanges during",
+      "link": "https://www.brantfordexpositor.ca/press-releases/business-wire/interactive-brokers-adds-us-exchange-routing-to-overnight-trading-enhancing-liquidity-for-24-5-stock-trading/",
+      "press": "The Expositor",
+      "pubDate": "2026-12-08T00:09:18+09:00",
+      "date": "2026-12-08",
+      "category": "broker",
+      "companies": [
+        "Interactive Brokers"
+      ]
+    },
+    {
+      "title": "Interactive Brokers Adds US Exchange Routing to Overnight Trading, Enhancing Liquidity for 24/5 Stock Trading",
+      "description": "GREENWICH, Conn. -- Interactive Brokers (Nasdaq: IBKR), an automated global broker, today announced that it has added routing to US stock exchanges during",
+      "link": "https://www.nugget.ca/press-releases/business-wire/interactive-brokers-adds-us-exchange-routing-to-overnight-trading-enhancing-liquidity-for-24-5-stock-trading/",
+      "press": "The North Bay Nugget",
+      "pubDate": "2026-12-08T00:09:11+09:00",
+      "date": "2026-12-08",
+      "category": "broker",
+      "companies": [
+        "Interactive Brokers"
+      ]
+    },
+    {
+      "title": "Interactive Brokers Adds US Exchange Routing to Overnight Trading, Enhancing Liquidity for 24/5 Stock Trading",
+      "description": "GREENWICH, Conn. -- Interactive Brokers (Nasdaq: IBKR), an automated global broker, today announced that it has added routing to US stock exchanges during",
+      "link": "https://lfpress.com/press-releases/business-wire/interactive-brokers-adds-us-exchange-routing-to-overnight-trading-enhancing-liquidity-for-24-5-stock-trading/",
+      "press": "The London Free Press",
+      "pubDate": "2026-12-08T00:09:04+09:00",
+      "date": "2026-12-08",
+      "category": "broker",
+      "companies": [
+        "Interactive Brokers"
+      ]
+    },
+    {
+      "title": "Interactive Brokers Adds US Exchange Routing to Overnight Trading, Enhancing Liquidity for 24/5 Stock Trading",
+      "description": "GREENWICH, Conn. -- Interactive Brokers (Nasdaq: IBKR), an automated global broker, today announced that it has added routing to US stock exchanges during",
+      "link": "https://www.thewhig.com/press-releases/business-wire/interactive-brokers-adds-us-exchange-routing-to-overnight-trading-enhancing-liquidity-for-24-5-stock-trading/",
+      "press": "The Kingston Whig-Standard",
+      "pubDate": "2026-12-08T00:09:00+09:00",
+      "date": "2026-12-08",
+      "category": "broker",
+      "companies": [
+        "Interactive Brokers"
+      ]
+    },
+    {
+      "title": "Interactive Brokers Adds US Exchange Routing to Overnight Trading, Enhancing Liquidity for 24/5 Stock Trading",
+      "description": "GREENWICH, Conn. -- Interactive Brokers (Nasdaq: IBKR), an automated global broker, today announced that it has added routing to US stock exchanges during",
+      "link": "https://financialpost.com/press-releases/business-wire/interactive-brokers-adds-us-exchange-routing-to-overnight-trading-enhancing-liquidity-for-24-5-stock-trading/",
+      "press": "Financial Post",
+      "pubDate": "2026-12-08T00:08:49+09:00",
+      "date": "2026-12-08",
+      "category": "broker",
+      "companies": [
+        "Interactive Brokers"
+      ]
+    },
+    {
+      "title": "Interactive Brokers Adds US Exchange Routing to Overnight Trading, Enhancing Liquidity for 24/5 Stock Trading",
+      "description": "GREENWICH, Conn. -- Interactive Brokers (Nasdaq: IBKR), an automated global broker, today announced that it has added routing to US stock exchanges during",
+      "link": "https://nationalpost.com/press-releases/business-wire/interactive-brokers-adds-us-exchange-routing-to-overnight-trading-enhancing-liquidity-for-24-5-stock-trading/",
+      "press": "National Post",
+      "pubDate": "2026-12-08T00:08:48+09:00",
+      "date": "2026-12-08",
+      "category": "broker",
+      "companies": [
+        "Interactive Brokers"
+      ]
+    },
+    {
+      "title": "Interactive Brokers Adds US Exchange Routing to Overnight Trading, Enhancing Liquidity for 24/5 Stock Trading",
+      "description": "Interactive Brokers (Nasdaq: IBKR), an automated global broker, today announced that it has added routing to US stock exchanges during overnight trading hours, giving clients access to additional sources of liquidity while continuing to offer its established 24/5 US stock trading service. US stock exchanges are expanding their trading hours, moving toward 23-hour-a-day, five-day-a-week trading. [...]",
+      "link": "https://www.cityam.com/interactive-brokers-adds-us-exchange-routing-to-overnight-trading-enhancing-liquidity-for-24-5-stock-trading/",
+      "press": "City A.M.",
+      "pubDate": "2026-12-08T00:00:00+09:00",
+      "date": "2026-12-08",
+      "category": "broker",
+      "companies": [
+        "Interactive Brokers"
+      ]
+    },
+    {
+      "title": "Charles Schwab: The Market Is Getting It Wrong Again",
+      "description": "Charles Schwab is a Strong Buy after its decline to $89, trading at 14x forward earnings versus a 24.8x normal P/E.",
+      "link": "https://seekingalpha.com/article/4975241-charles-schwab-stock-market-getting-it-wrong-again",
+      "press": "Seeking Alpha",
+      "pubDate": "2026-12-07T21:15:00+09:00",
+      "date": "2026-12-07",
+      "category": "broker",
+      "companies": [
+        "Charles Schwab",
+        "Schwab"
+      ]
+    },
     {
       "title": "Round-the-clock trading looms, bringing headaches and opportunities",
       "description": "Round-the-clock trading for stocks will begin soon, enabling quicker investor reactions to news outside market hours. While some exchanges support this shift, many financial institutions remain skeptical about its practicality. Analysts predict various challenges, including decreased liquidity and increased volatility during the overnight trading session. Concurrently, retail brokers like Robinhood have provided round-the-clock trading since 2023 using alternative systems. Overall, the transition may affect market dynamics significantly, albeit gradually.",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/round-the-clock-trading-looms-bringing-headaches-and-opportunities/articleshow/136512349.cms",
       "press": "The Economic Times",
-      "pubDate": "2026-12-07T11:08:00+09:00",
+      "pubDate": "2026-12-07T02:08:00+00:00",
       "date": "2026-12-07",
       "category": "broker",
       "companies": [
@@ -3723,223 +3836,6 @@
       "press": "CoinGape",
       "pubDate": "2026-10-09T06:02:00+00:00",
       "date": "2026-10-09",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
-      ]
-    },
-    {
-      "title": "Cathie Wood's ARK Invest Doubles Down On Air Taxi Stocks, Defense Plays",
-      "description": "Cathie Wood buys more air taxi stocks and defense names for the second day in a row. Sells more Robinhood, DraftKings.",
-      "link": "https://www.investors.com/news/cathie-wood-ark-invest-air-taxi-joby-archer-aviation-defense-aerovironment-kratos/",
-      "press": "Investor's Business Daily",
-      "pubDate": "2026-10-08T13:16:38+00:00",
-      "date": "2026-10-08",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
-      ]
-    },
-    {
-      "title": "Webull plunged 32% on report of ‘structural’ ties to China",
-      "description": "The US House Select Committee says Webull’s \"American\" brokerage and crypto trading brand has structural ties to China.",
-      "link": "https://protos.com/webull-plunged-32-on-report-of-structural-ties-to-china/",
-      "press": "Protos",
-      "pubDate": "2026-10-08T11:39:35+00:00",
-      "date": "2026-10-08",
-      "category": "broker",
-      "companies": [
-        "Webull"
-      ]
-    },
-    {
-      "title": "Sequoia-backed Catalyst raises $30 million to build AI trading agents for everyday investors",
-      "description": "A $30 million seed round will help the startup’s founders build out their army of investing agents.",
-      "link": "https://fortune.com/2026/10/08/sequoia-backed-catalyst-raises-30-million-build-ai-trading-agents-everyday-investors/",
-      "press": "Fortune",
-      "pubDate": "2026-10-08T11:31:22+00:00",
-      "date": "2026-10-08",
-      "category": "theme",
-      "companies": [
-        "업계테마"
-      ]
-    },
-    {
-      "title": "Why is NEAR Protocol Price Outperforming BTC, ETH and XRP Today?",
-      "description": "NEAR Protocol price gains 7%, outpacing BTC, ETH and XRP, with Robinhood integration and growing Intents activity in focus.",
-      "link": "https://coingape.com/markets/why-is-near-protocol-price-outperforming-btc-eth-and-xrp-today/",
-      "press": "CoinGape",
-      "pubDate": "2026-10-08T11:15:28+00:00",
-      "date": "2026-10-08",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
-      ]
-    },
-    {
-      "title": "Bitcoin News Today: Robinhood Makes a $25M BTC Bet as Remittix Targets Its Next 40,000 Users",
-      "description": "Bitcoin news today has a new corporate buyer. Robinhood says it has added $25 million worth of BTC to its balance sheet, a move its crypto chief described as a signal of the company’s commitment to the sector",
-      "link": "https://techbullion.com/bitcoin-news-today-robinhood-makes-a-25m-btc-bet-as-remittix-targets-its-next-40000-users/",
-      "press": "TechBullion",
-      "pubDate": "2026-10-07T23:45:01+00:00",
-      "date": "2026-10-08",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
-      ]
-    },
-    {
-      "title": "Robinhood Adds $25 Million in Bitcoin to Its Corporate Balance Sheet",
-      "description": "Robinhood says it bought $25 million worth of Bitcoin for its corporate balance sheet, adding direct exposure while keeping customer holdings in separate custody wallets.",
-      "link": "https://www.cryptobreaking.com/robinhood-adds-25-million-in/",
-      "press": "Crypto Breaking News",
-      "pubDate": "2026-10-07T21:12:10+00:00",
-      "date": "2026-10-08",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
-      ]
-    },
-    {
-      "title": "Why Webull (BULL) Stock Is Crashing Today - October 7, 2026",
-      "description": "Online brokerage Webull (BULL) plunged by about 20% on Wednesday after a bipartisan House committee raised national security concerns about the ...",
-      "link": "https://markets.businessinsider.com/news/stocks/why-webull-bull-stock-is-crashing-today-october-7-2026-1036607129",
-      "press": "Markets Insider",
-      "pubDate": "2026-10-07T20:55:56+00:00",
-      "date": "2026-10-08",
-      "category": "broker",
-      "companies": [
-        "Webull"
-      ]
-    },
-    {
-      "title": "Trading app Webull tanks 18 percent over ‘ties’ to Chinese government, national security concerns: report",
-      "description": "Webull, a digital brokerage platform, is quietly “tied in structural ways” to the Chinese government -- representing a national security threat to the nation’s finances, according to reported findings from US lawmakers.",
-      "link": "https://nypost.com/2026/10/07/business/trading-app-webull-plummets-18-percent-over-ties-to-chinese-government-national-security-concerns-report/",
-      "press": "New York Post",
-      "pubDate": "2026-10-07T20:16:15+00:00",
-      "date": "2026-10-08",
-      "category": "broker",
-      "companies": [
-        "Webull"
-      ]
-    },
-    {
-      "title": "Stocks Fall as Treasury Yields Hit New Highs: Stock Market Today",
-      "description": "Bond yields notched their highest levels since 2002 Wednesday, while Webull, Caterpillar and Deere were hit with regulatory headwinds.",
-      "link": "https://www.kiplinger.com/investing/stocks/stocks-fall-as-treasury-yields-hit-new-highs-stock-market-today",
-      "press": "Kiplinger",
-      "pubDate": "2026-10-07T20:10:27+00:00",
-      "date": "2026-10-08",
-      "category": "broker",
-      "companies": [
-        "Webull"
-      ]
-    },
-    {
-      "title": "US Investors Want to up Their Crypto Holdings: Charles Schwab",
-      "description": "Charles Schwab research shows American investors who hold crypto want to keep adding over the next year.",
-      "link": "https://bitcoinmagazine.com/news/charles-schwab-says-investors-want-crypto",
-      "press": "Bitcoin Magazine",
-      "pubDate": "2026-10-07T19:38:16+00:00",
-      "date": "2026-10-08",
-      "category": "broker",
-      "companies": [
-        "Charles Schwab",
-        "Schwab"
-      ]
-    },
-    {
-      "title": "Raydium Price Prediction: LaunchLab Opens to Tokenized Stocks, but Can RAY Outrun Remittix?",
-      "description": "Raydium price prediction discussions have a new asset class to consider. A stock-paired token launchpad integrated with Raydium's LaunchLab, bringing tokenized equity themes into a venue previously associated heavily with Solana",
-      "link": "https://techbullion.com/raydium-price-prediction-launchlab-opens-to-tokenized-stocks-but-can-ray-outrun-remittix/",
-      "press": "TechBullion",
-      "pubDate": "2026-10-07T17:30:05+00:00",
-      "date": "2026-10-08",
-      "category": "theme",
-      "companies": [
-        "업계테마"
-      ]
-    },
-    {
-      "title": "Webull Shares Slide on Report of Congressional Panel's Concerns on Company's China Ties -- Update",
-      "description": "By Kelly Cloonan\nShares of Webull declined after CNBC reported that a bipartisan congressional committee found the digital investment platform's ties to China's government pose a...",
-      "link": "https://www.marketscreener.com/news/webull-shares-slide-on-report-of-congressional-panel-s-concerns-on-company-s-china-ties-update-ce785ddeda81f724",
-      "press": "MarketScreener",
-      "pubDate": "2026-10-07T17:10:51+00:00",
-      "date": "2026-10-08",
-      "category": "broker",
-      "companies": [
-        "Webull"
-      ]
-    },
-    {
-      "title": "Webull China ties: Why US lawmakers say the trading app poses a national security risk",
-      "description": "Webull faces a US national security warning over its China ties, data, ownership and workforce as lawmakers raise concerns about risks to American investors.  | World News",
-      "link": "https://www.hindustantimes.com/world-news/webull-china-ties-why-us-lawmakers-say-the-trading-app-poses-a-national-security-risk-101791392224359.html",
-      "press": "Hindustan Times",
-      "pubDate": "2026-10-07T17:09:54+00:00",
-      "date": "2026-10-08",
-      "category": "broker",
-      "companies": [
-        "Webull"
-      ]
-    },
-    {
-      "title": "Webull Stock Crashes Over 20% On 'Security Risks' As US House Panel Finds China Ties",
-      "description": "Webull shares plunged over 20% after a US House panel flagged alleged China ties and potential national security risks linked to the brokerage's ownership and technology.",
-      "link": "https://www.ndtvprofit.com/markets/webull-stock-crashes-over-20-on-security-risks-as-us-house-panel-finds-china-ties-12152733",
-      "press": "NDTV Profit",
-      "pubDate": "2026-10-07T16:05:16+00:00",
-      "date": "2026-10-08",
-      "category": "broker",
-      "companies": [
-        "Webull"
-      ]
-    },
-    {
-      "title": "US stocks: Webull shares plunge 18% after report flags structural ties to China",
-      "description": "Webull shares fell by more than 18% following a report connecting the platform to the Chinese government. The House Select Committee on China revealed discrepancies between Webulls marketing and its operational reality. Concerns were raised about the companys reliance on infrastructure subject to Chinese laws. Analysts expressed uncertainty about the regulatory implications affecting the stock's performance. This scrutiny reflects growing apprehension in Washington regarding Chinese involvement in critical US sectors.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/webull-sinks-over-19-after-cnbc-reports-us-house-panel-flagged-china-ties/articleshow/134769396.cms",
-      "press": "The Economic Times",
-      "pubDate": "2026-10-07T15:18:00+00:00",
-      "date": "2026-10-08",
-      "category": "broker",
-      "companies": [
-        "Webull"
-      ]
-    },
-    {
-      "title": "Webull sinks over 19% after CNBC reports US House panel flagged China ties",
-      "description": "Webull's shares fell more than 18% on Wednesday after CNBC reported that a US congressional panel had found the online trading platform \"tied in structural ways\" to China's government.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/webull-sinks-over-19-after-cnbc-reports-us-house-panel-flagged-china-ties/articleshow/134769396.cms",
-      "press": "The Economic Times",
-      "pubDate": "2026-10-07T15:18:00+00:00",
-      "date": "2026-10-08",
-      "category": "broker",
-      "companies": [
-        "Webull"
-      ]
-    },
-    {
-      "title": "Webull sinks after CNBC reports U.S. House panel flagged China ties",
-      "description": "Online trading platform responds with a strong rebuke",
-      "link": "https://www.theglobeandmail.com/investing/article-webull-sinks-after-cnbc-reports-us-house-panel-flagged-china-ties/",
-      "press": "The Globe and Mail",
-      "pubDate": "2026-10-07T15:10:43+00:00",
-      "date": "2026-10-08",
-      "category": "broker",
-      "companies": [
-        "Webull"
-      ]
-    },
-    {
-      "title": "Cathie Wood Trims SpaceX, DraftKings, Robinhood Shares. Adds $16 Mil In Air Taxi Stocks.",
-      "description": "Cathie Wood and her ARK Invest firm shifted holdings for SpaceX, DraftKings Robinhood, load up on air taxi, defense names.",
-      "link": "https://www.investors.com/news/cathie-wood-ark-invest-shift-holdings-spacex-stock-draftkings-robinhood-air-taxi-evtol/",
-      "press": "Investor's Business Daily",
-      "pubDate": "2026-10-07T15:01:36+00:00",
-      "date": "2026-10-08",
       "category": "broker",
       "companies": [
         "Robinhood"
