@@ -1,9 +1,33 @@
 {
-  "lastUpdated": "2026-12-09T09:06:57Z",
+  "lastUpdated": "2026-12-10T02:10:15Z",
   "source": "GNews.io",
   "retentionDays": 60,
   "count": 310,
   "news": [
+    {
+      "title": "Cboe and Ondo Explore US Tokenized Stock Trading Venue",
+      "description": "Cboe partnered with Ondo Finance to assess a US trading venue for tokenized stocks and expand overseas investor access to onchain securities.",
+      "link": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue",
+      "press": "Cointelegraph",
+      "pubDate": "2026-12-09T19:01:29+09:00",
+      "date": "2026-12-09",
+      "category": "theme",
+      "companies": [
+        "업계테마"
+      ]
+    },
+    {
+      "title": "SC rejects Duterte, 2 other petitions on impeachment vote threshold",
+      "description": "MANILA, Philippines — The Supreme Court (SC) rejected the consolidated petitions of Vice President Sara Duterte and Senators Robinhood Padilla and Christopher Lawrence Go challenging the Senate’s method of determining the two-thirds vote needed to convict her in her impeachment trial.",
+      "link": "https://www.manilatimes.net/2026/12/09/news/sc-rejects-duterte-2-other-petitions-on-impeachment-vote-threshold/2486582",
+      "press": "The Manila Times",
+      "pubDate": "2026-12-09T18:16:00+09:00",
+      "date": "2026-12-09",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
     {
       "title": "Your trading app already offers 24-hour trading, but it's not the same as Wall Street's new 23-hour session. Here's the difference",
       "description": "23-hour stock trading has begun with Nasdaq and four other U.S. exchanges moving to a 23/5 schedule from December 6. The change adds overnight exchange trading from 9 p.m. to around 4 a.m. ET. Robinhood, Schwab and Webull already offer separate overnight services. Investors must check broker access, eligible stocks, trading prices and settlement rules before placing orders.",
@@ -3776,30 +3800,6 @@
       "press": "Crypto News",
       "pubDate": "2026-10-11T07:04:51+00:00",
       "date": "2026-10-11",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
-      ]
-    },
-    {
-      "title": "Robinhood Chain slowdown spreads from fees to trading as transactions fall 40%",
-      "description": "Daily activity has dropped from 10.8 million transactions to 6.2 million since mid-September even as Robinhood keeps paying network fees on customer swaps.",
-      "link": "https://www.coindesk.com/markets/2026/10/10/robinhood-chain-slowdown-spreads-from-fees-to-trading-as-transactions-fall-more-than-40",
-      "press": "CoinDesk",
-      "pubDate": "2026-10-10T04:44:35+00:00",
-      "date": "2026-10-10",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
-      ]
-    },
-    {
-      "title": "Robinhood Chain is weighing new payment",
-      "description": "A recently updated version of the paid-for transaction-ordering technology “Time Boost” will be available on Arbitrum, Robinhood Chain’s infrastructure provider.",
-      "link": "https://www.coindesk.com/business/2026/10/09/robinhood-chain-considers-technology-that-gives-paying-traders-priority",
-      "press": "CoinDesk",
-      "pubDate": "2026-10-09T18:11:00+00:00",
-      "date": "2026-10-10",
       "category": "broker",
       "companies": [
         "Robinhood"
