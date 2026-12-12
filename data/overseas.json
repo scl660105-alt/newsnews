@@ -1,8 +1,68 @@
 {
-  "lastUpdated": "2026-12-11T13:16:16Z",
+  "lastUpdated": "2026-12-12T09:04:01Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
   "count": 28,
   "news": [
+    {
+      "title": "Robinhood Event Contracts Jump 117% as Crypto Trading Volume Slumps 50%",
+      "description": "Robinhood reported a notable split in trading momentum for November: activity in its prediction-style “event contracts” surged, while crypto trading",
+      "link": "https://www.cryptobreaking.com/robinhood-event-contracts-jump-117-2/",
+      "press": "Crypto Breaking News",
+      "pubDate": "2026-12-12T00:42:54+09:00",
+      "date": "2026-12-12",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
+    {
+      "title": "Robinhood Event Contracts Jump 117% as Crypto Volume Drops 50%",
+      "description": "Robinhood’s latest operating update shows a sharp split between the momentum of its prediction market business and the cooling of its broader",
+      "link": "https://www.cryptobreaking.com/robinhood-event-contracts-jump-117/",
+      "press": "Crypto Breaking News",
+      "pubDate": "2026-12-11T22:40:20+09:00",
+      "date": "2026-12-11",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
+    {
+      "title": "Big Week for Cardano: ADA Futures Listed on Robinhood and Revolut X",
+      "description": "Cardano expands futures footprint as Robinhood and Revolut X embrace ADA.",
+      "link": "https://u.today/big-week-for-cardano-ada-futures-listed-on-robinhood-and-revolut-x",
+      "press": "U.Today",
+      "pubDate": "2026-12-11T22:25:20+09:00",
+      "date": "2026-12-11",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
+    {
+      "title": "Robinhood Event Contracts Rise 117%, Crypto Trading Halves",
+      "description": "Robinhood’s event contracts rose 117% year-over-year, while its notional crypto trading volume nearly halved during the same period.",
+      "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves",
+      "press": "Cointelegraph",
+      "pubDate": "2026-12-11T22:15:00+09:00",
+      "date": "2026-12-11",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
+    {
+      "title": "Ledger Taproot Flaw, Nasdaq Tokenization, Digital Euro",
+      "description": "Today in crypto, Ledger users face a potential Bitcoin Taproot security flaw, Nasdaq plans a tokenized stock trading venue for 2027, and EU lawmakers agree on digital euro rules.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "press": "Cointelegraph",
+      "pubDate": "2026-12-11T15:00:00+09:00",
+      "date": "2026-12-11",
+      "category": "theme",
+      "companies": [
+        "업계테마"
+      ]
+    },
     {
       "title": "Nasdaq To Launch Platform for Tokenized Stocks",
       "description": "Nasdaq plans to launch Latitude ATS in 2027 as competition among US exchanges intensifies and the tokenized stock market grows 637% year over year.",
@@ -140,54 +200,6 @@
       ]
     },
     {
-      "title": "Interactive Brokers Adds US Exchange Routing to Overnight Trading, Enhancing Liquidity for 24/5 Stock Trading",
-      "description": "GREENWICH, Conn. -- Interactive Brokers (Nasdaq: IBKR), an automated global broker, today announced that it has added routing to US stock exchanges during",
-      "link": "https://lfpress.com/press-releases/business-wire/interactive-brokers-adds-us-exchange-routing-to-overnight-trading-enhancing-liquidity-for-24-5-stock-trading/",
-      "press": "The London Free Press",
-      "pubDate": "2026-12-08T00:09:04+09:00",
-      "date": "2026-12-08",
-      "category": "broker",
-      "companies": [
-        "Interactive Brokers"
-      ]
-    },
-    {
-      "title": "Interactive Brokers Adds US Exchange Routing to Overnight Trading, Enhancing Liquidity for 24/5 Stock Trading",
-      "description": "GREENWICH, Conn. -- Interactive Brokers (Nasdaq: IBKR), an automated global broker, today announced that it has added routing to US stock exchanges during",
-      "link": "https://www.thewhig.com/press-releases/business-wire/interactive-brokers-adds-us-exchange-routing-to-overnight-trading-enhancing-liquidity-for-24-5-stock-trading/",
-      "press": "The Kingston Whig-Standard",
-      "pubDate": "2026-12-08T00:09:00+09:00",
-      "date": "2026-12-08",
-      "category": "broker",
-      "companies": [
-        "Interactive Brokers"
-      ]
-    },
-    {
-      "title": "Interactive Brokers Adds US Exchange Routing to Overnight Trading, Enhancing Liquidity for 24/5 Stock Trading",
-      "description": "GREENWICH, Conn. -- Interactive Brokers (Nasdaq: IBKR), an automated global broker, today announced that it has added routing to US stock exchanges during",
-      "link": "https://financialpost.com/press-releases/business-wire/interactive-brokers-adds-us-exchange-routing-to-overnight-trading-enhancing-liquidity-for-24-5-stock-trading/",
-      "press": "Financial Post",
-      "pubDate": "2026-12-08T00:08:49+09:00",
-      "date": "2026-12-08",
-      "category": "broker",
-      "companies": [
-        "Interactive Brokers"
-      ]
-    },
-    {
-      "title": "Interactive Brokers Adds US Exchange Routing to Overnight Trading, Enhancing Liquidity for 24/5 Stock Trading",
-      "description": "GREENWICH, Conn. -- Interactive Brokers (Nasdaq: IBKR), an automated global broker, today announced that it has added routing to US stock exchanges during",
-      "link": "https://nationalpost.com/press-releases/business-wire/interactive-brokers-adds-us-exchange-routing-to-overnight-trading-enhancing-liquidity-for-24-5-stock-trading/",
-      "press": "National Post",
-      "pubDate": "2026-12-08T00:08:48+09:00",
-      "date": "2026-12-08",
-      "category": "broker",
-      "companies": [
-        "Interactive Brokers"
-      ]
-    },
-    {
       "title": "Fight over tokenized stocks heats up as AMC asks SEC to require opt-in process",
       "description": "The largest U.S. movie theater chain, which previously pushed back on Robinhood’s tokenized listing of its stock without its consent, wants the SEC to require company approval.",
       "link": "https://fortune.com/2026/12/02/tokenized-stocks-fight-amc-sec-opt-in-process/",
@@ -245,18 +257,6 @@
       "category": "market",
       "companies": [
         "거래소·규제"
-      ]
-    },
-    {
-      "title": "Injective Pushes SEC to Extend Tokenized Stocks to Orderbooks",
-      "description": "Injective urges the SEC to extend its tokenized stock framework to on-chain orderbooks, arguing they match AMMs on investor protection.",
-      "link": "https://coingape.com/injective-pushes-sec-to-extend-tokenized-stock-framework-to-on-chain-orderbooks/",
-      "press": "CoinGape",
-      "pubDate": "2026-11-27T01:40:20+09:00",
-      "date": "2026-11-27",
-      "category": "theme",
-      "companies": [
-        "업계테마"
       ]
     },
     {
