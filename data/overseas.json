@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T09:04:01Z",
+  "lastUpdated": "2026-12-13T03:44:35Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
   "count": 28,
   "news": [
@@ -49,18 +49,6 @@
       "category": "broker",
       "companies": [
         "Robinhood"
-      ]
-    },
-    {
-      "title": "Ledger Taproot Flaw, Nasdaq Tokenization, Digital Euro",
-      "description": "Today in crypto, Ledger users face a potential Bitcoin Taproot security flaw, Nasdaq plans a tokenized stock trading venue for 2027, and EU lawmakers agree on digital euro rules.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "press": "Cointelegraph",
-      "pubDate": "2026-12-11T15:00:00+09:00",
-      "date": "2026-12-11",
-      "category": "theme",
-      "companies": [
-        "업계테마"
       ]
     },
     {
@@ -257,6 +245,18 @@
       "category": "market",
       "companies": [
         "거래소·규제"
+      ]
+    },
+    {
+      "title": "Injective Pushes SEC to Extend Tokenized Stocks to Orderbooks",
+      "description": "Injective urges the SEC to extend its tokenized stock framework to on-chain orderbooks, arguing they match AMMs on investor protection.",
+      "link": "https://coingape.com/injective-pushes-sec-to-extend-tokenized-stock-framework-to-on-chain-orderbooks/",
+      "press": "CoinGape",
+      "pubDate": "2026-11-27T01:40:20+09:00",
+      "date": "2026-11-27",
+      "category": "theme",
+      "companies": [
+        "업계테마"
       ]
     },
     {
