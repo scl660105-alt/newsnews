@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-13T20:46:24Z",
+  "lastUpdated": "2026-12-14T12:00:29Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
-  "count": 28,
+  "count": 16,
   "news": [
     {
       "title": "Robinhood Event Contracts Jump 117% as Crypto Trading Volume Slumps 50%",
@@ -28,66 +28,6 @@
       ]
     },
     {
-      "title": "Big Week for Cardano: ADA Futures Listed on Robinhood and Revolut X",
-      "description": "Cardano expands futures footprint as Robinhood and Revolut X embrace ADA.",
-      "link": "https://u.today/big-week-for-cardano-ada-futures-listed-on-robinhood-and-revolut-x",
-      "press": "U.Today",
-      "pubDate": "2026-12-11T22:25:20+09:00",
-      "date": "2026-12-11",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
-      ]
-    },
-    {
-      "title": "Robinhood Event Contracts Rise 117%, Crypto Trading Halves",
-      "description": "Robinhood’s event contracts rose 117% year-over-year, while its notional crypto trading volume nearly halved during the same period.",
-      "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves",
-      "press": "Cointelegraph",
-      "pubDate": "2026-12-11T22:15:00+09:00",
-      "date": "2026-12-11",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
-      ]
-    },
-    {
-      "title": "Nasdaq To Launch Platform for Tokenized Stocks",
-      "description": "Nasdaq plans to launch Latitude ATS in 2027 as competition among US exchanges intensifies and the tokenized stock market grows 637% year over year.",
-      "link": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue",
-      "press": "Cointelegraph",
-      "pubDate": "2026-12-11T02:56:41+09:00",
-      "date": "2026-12-11",
-      "category": "theme",
-      "companies": [
-        "업계테마"
-      ]
-    },
-    {
-      "title": "Broadridge Launches Stock Tokenization Pilot for Employee Shareholders",
-      "description": "Broadridge Financial Solutions has launched a pilot program that lets eligible employees tokenize shares of its own common stock—an effort to test whether",
-      "link": "https://www.cryptobreaking.com/broadridge-launches-stock-tokenization-pilot/",
-      "press": "Crypto Breaking News",
-      "pubDate": "2026-12-10T17:05:13+09:00",
-      "date": "2026-12-10",
-      "category": "theme",
-      "companies": [
-        "업계테마"
-      ]
-    },
-    {
-      "title": "Broadridge Tests Stock Tokenization for Employees",
-      "description": "The pilot allows eligible employees to convert their shares into blockchain-based tokens while retaining voting rights, with plans for a broader shareholder rollout.",
-      "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders",
-      "press": "Cointelegraph",
-      "pubDate": "2026-12-10T08:10:25+09:00",
-      "date": "2026-12-10",
-      "category": "theme",
-      "companies": [
-        "업계테마"
-      ]
-    },
-    {
       "title": "Bitcoin rebounds towards $50,000 as Strategy, Coinbase and Robinhood stocks jump after crypto market sell-off",
       "description": "Bitcoin rebounds towards $50,000 as Strategy, Coinbase and Robinhood stocks jump, while quantum computing fears and market losses keep investors cautious.",
       "link": "https://www.hindustantimes.com/world-news/us-news/bitcoin-rebounds-towards-50-000-as-strategy-coinbase-and-robinhood-stocks-jump-after-crypto-market-selloff-101796837131561.html",
@@ -106,30 +46,6 @@
       "press": "The Economic Times",
       "pubDate": "2026-12-10T02:37:07+09:00",
       "date": "2026-12-10",
-      "category": "theme",
-      "companies": [
-        "업계테마"
-      ]
-    },
-    {
-      "title": "SC junks VP petition for higher vote limit",
-      "description": "THE Supreme Court rejected the consolidated petitions of Vice President Sara Duterte, and Senators Robinhood Padilla and Bong Go challenging the Senate’s method of determining the two-thirds vote needed to convict her in her impeachment trial.",
-      "link": "https://www.manilatimes.net/2026/12/10/news/sc-junks-vp-petition-for-higher-vote-limit/2486956",
-      "press": "The Manila Times",
-      "pubDate": "2026-12-10T01:20:00+09:00",
-      "date": "2026-12-10",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
-      ]
-    },
-    {
-      "title": "Cboe and Ondo Explore US Tokenized Stock Trading Venue",
-      "description": "Cboe partnered with Ondo Finance to assess a US trading venue for tokenized stocks and expand overseas investor access to onchain securities.",
-      "link": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue",
-      "press": "Cointelegraph",
-      "pubDate": "2026-12-09T19:01:29+09:00",
-      "date": "2026-12-09",
       "category": "theme",
       "companies": [
         "업계테마"
@@ -158,69 +74,68 @@
       "companies": [
         "Schwab",
         "Robinhood",
-        "Webull",
-        "업계테마",
-        "거래소·규제"
+        "Webull"
       ]
     },
     {
-      "title": "Interactive Brokers Adds US Exchange Routing to Overnight Trading, Enhancing Liquidity for 24/5 Stock Trading",
-      "description": "GREENWICH, Conn. -- Interactive Brokers (Nasdaq: IBKR), an automated global broker, today announced that it has added routing to US stock exchanges during",
-      "link": "https://www.brantfordexpositor.ca/press-releases/business-wire/interactive-brokers-adds-us-exchange-routing-to-overnight-trading-enhancing-liquidity-for-24-5-stock-trading/",
-      "press": "The Expositor",
-      "pubDate": "2026-12-08T00:09:18+09:00",
-      "date": "2026-12-08",
+      "title": "Charles Schwab: The Market Is Getting It Wrong Again",
+      "description": "Charles Schwab is a Strong Buy after its decline to $89, trading at 14x forward earnings versus a 24.8x normal P/E.",
+      "link": "https://seekingalpha.com/article/4975241-charles-schwab-stock-market-getting-it-wrong-again",
+      "press": "Seeking Alpha",
+      "pubDate": "2026-12-07T21:15:00+09:00",
+      "date": "2026-12-07",
       "category": "broker",
       "companies": [
-        "Interactive Brokers"
+        "Charles Schwab",
+        "Schwab"
       ]
     },
     {
-      "title": "Interactive Brokers Adds US Exchange Routing to Overnight Trading, Enhancing Liquidity for 24/5 Stock Trading",
-      "description": "GREENWICH, Conn. -- Interactive Brokers (Nasdaq: IBKR), an automated global broker, today announced that it has added routing to US stock exchanges during",
-      "link": "https://www.nugget.ca/press-releases/business-wire/interactive-brokers-adds-us-exchange-routing-to-overnight-trading-enhancing-liquidity-for-24-5-stock-trading/",
-      "press": "The North Bay Nugget",
-      "pubDate": "2026-12-08T00:09:11+09:00",
-      "date": "2026-12-08",
-      "category": "broker",
-      "companies": [
-        "Interactive Brokers"
-      ]
-    },
-    {
-      "title": "Fight over tokenized stocks heats up as AMC asks SEC to require opt-in process",
-      "description": "The largest U.S. movie theater chain, which previously pushed back on Robinhood’s tokenized listing of its stock without its consent, wants the SEC to require company approval.",
-      "link": "https://fortune.com/2026/12/02/tokenized-stocks-fight-amc-sec-opt-in-process/",
-      "press": "Fortune",
-      "pubDate": "2026-12-03T02:20:12+09:00",
-      "date": "2026-12-03",
-      "category": "theme",
-      "companies": [
-        "업계테마"
-      ]
-    },
-    {
-      "title": "AMC CEO urges SEC to require company approval for tokenized stock trading",
-      "description": "AMC CEO Adam Aron has urged the SEC to require written issuer consent for tokenized stocks and introduce stronger safeguards for companies and investors.",
-      "link": "https://crypto.news/amc-ceo-urges-sec-to-require-company-approval-for-tokenized-stock-trading/",
-      "press": "Crypto News",
-      "pubDate": "2026-12-02T16:23:36+09:00",
-      "date": "2026-12-02",
-      "category": "theme",
-      "companies": [
-        "업계테마"
-      ]
-    },
-    {
-      "title": "Anthropic expected to join Nasdaq 100, JP Morgan says",
-      "description": "Anthropic is expected to be added to the Nasdaq 100 later this month, potentially prompting index-tracking funds to buy about $12.7 billion of its shares, J.P. Morgan said. The brokerage expects cloud infrastructure firm CoreWeave to be removed from the index.",
-      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/anthropic-expected-to-join-nasdaq-100-jp-morgan-says/articleshow/136339832.cms",
+      "title": "Round-the-clock trading looms, bringing headaches and opportunities",
+      "description": "Round-the-clock trading for stocks will begin soon, enabling quicker investor reactions to news outside market hours. While some exchanges support this shift, many financial institutions remain skeptical about its practicality. Analysts predict various challenges, including decreased liquidity and increased volatility during the overnight trading session. Concurrently, retail brokers like Robinhood have provided round-the-clock trading since 2023 using alternative systems. Overall, the transition may affect market dynamics significantly, albeit gradually.",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/round-the-clock-trading-looms-bringing-headaches-and-opportunities/articleshow/136512349.cms",
       "press": "The Economic Times",
-      "pubDate": "2026-12-02T01:19:00+09:00",
-      "date": "2026-12-02",
-      "category": "market",
+      "pubDate": "2026-12-07T11:08:00+09:00",
+      "date": "2026-12-07",
+      "category": "broker",
       "companies": [
-        "거래소·규제"
+        "Robinhood"
+      ]
+    },
+    {
+      "title": "Coinbase backs off 9% as bitcoin selloff deepens amid AI-driven encryption fears",
+      "description": "Coinbase stock fell 9% to $98.17 after a nearly 22% loss over the prior month before today's session; Robinhood dropped 6% and XLF lost almost 2%.",
+      "link": "https://seekingalpha.com/news/4679185-coinbase-backs-off-9-as-bitcoin-selloff-deepens-amid-ai-driven-encryption-fears",
+      "press": "Seeking Alpha",
+      "pubDate": "2026-12-04T00:08:24+09:00",
+      "date": "2026-12-04",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
+    {
+      "title": "CFTC Names Participants for the Dec.15 Talks on 24/7 US Trading",
+      "description": "The CFTC names Coinbase, Robinhood, Goldman Sachs, and CME for its Dec. 15 roundtable on bringing 24/7 trading to US derivatives markets.",
+      "link": "https://coingape.com/cftc-names-wall-street-and-crypto-giants-for-dec-15-talks-on-24-7-us-derivatives-trading/",
+      "press": "CoinGape",
+      "pubDate": "2026-12-02T04:06:09+09:00",
+      "date": "2026-12-02",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
+    {
+      "title": "You'll Soon Be Able to Trade Stocks Over the Weekend",
+      "description": "Robinhood is reportedly planning to introduce weekend trading in January as Wall Street moves closer to a 24/7 stock market.",
+      "link": "https://www.entrepreneur.com/business-news/youll-soon-be-able-to-trade-stocks-over-the-weekend-but-is-that-a-good-thing",
+      "press": "Entrepreneur",
+      "pubDate": "2026-12-02T00:30:00+09:00",
+      "date": "2026-12-02",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
       ]
     },
     {
@@ -260,27 +175,15 @@
       ]
     },
     {
-      "title": "BSE shares jump 48% in 2026 so far: HDFC Securities upgrades to BUY, hikes target; sees 18% returns",
-      "description": "BSE shares rose about 3% after HDFC Sec upgraded the stock to Buy from Add and raised its target price to ₹4,450. The brokerage cited recovering derivatives volumes, market-share gains and regulatory changes, while noting that Oct’s activity was boosted by volatility and an extra Sensex expiry.",
-      "link": "https://www.livemint.com/market/stock-market-news/bse-shares-jump-48-in-2026-so-far-hdfc-securities-upgrades-to-buy-hikes-target-sees-18-returns-revised-price-11795665701890.html",
-      "press": "Livemint",
-      "pubDate": "2026-11-26T13:57:32+09:00",
-      "date": "2026-11-26",
-      "category": "market",
-      "companies": [
-        "거래소·규제"
-      ]
-    },
-    {
-      "title": "NSE jumps 5% to new high on ICICI Sec's 'buy' call; target signals 20% rise",
-      "description": "NSE Share Price Target: ICICI Securities said that India's capital market is a multi-decade growth story, and NSE could be one of its biggest beneficiaries. The brokerage has set the NSE share price target at ₹2,650.",
-      "link": "https://www.business-standard.com/markets/news/nse-jumps-5-to-new-high-on-icici-sec-s-buy-call-target-signals-20-rise-126112500598_1.html",
-      "press": "Business Standard",
-      "pubDate": "2026-11-25T18:33:26+09:00",
+      "title": "AI Trading in India Promises Smarter Investment Bets-At a Steep New Risk",
+      "description": "AI-powered stock discovery tools are minimising the effort involved in research. However, building a financial chatbot comes with a significant challenge",
+      "link": "https://analyticsindiamag.com/ai-features/ai-trading-in-india-promises-smarter-investment-betsat-a-steep-new-risk",
+      "press": "Analytics India Magazine",
+      "pubDate": "2026-11-25T22:31:32+09:00",
       "date": "2026-11-25",
-      "category": "market",
+      "category": "theme",
       "companies": [
-        "거래소·규제"
+        "업계테마"
       ]
     },
     {
@@ -290,54 +193,6 @@
       "press": "The Manila Times",
       "pubDate": "2026-11-24T20:38:47+09:00",
       "date": "2026-11-24",
-      "category": "market",
-      "companies": [
-        "거래소·규제"
-      ]
-    },
-    {
-      "title": "Got Anthropic shares at $83? When ANT stock will reach your brokerage account and the broker rule that could cost you future IPOs",
-      "description": "Anthropic IPO price (ANT stock): Anthropic made its Nasdaq debut under the ticker ANT at $83 a share, putting its market value at about $1.10 trillion. The $81.34 billion IPO is the largest on record. Pre-trading perpetual futures pointed to $104, but those contracts were not actual shares. IPO allocations are scheduled to settle November 20. Investors selling within 30 days should check their broker's rules, which may restrict access to future IPOs.",
-      "link": "https://economictimes.indiatimes.com/world/us/got-anthropic-shares-at-83-when-ant-stock-will-reach-your-brokerage-account-and-the-broker-rule-that-could-cost-you-future-ipos/articleshow/135997985.cms",
-      "press": "The Economic Times",
-      "pubDate": "2026-11-20T02:40:00+09:00",
-      "date": "2026-11-20",
-      "category": "market",
-      "companies": [
-        "거래소·규제"
-      ]
-    },
-    {
-      "title": "Anthropic IPO explained: $83 share price, $1.5 trillion valuation and who controls it",
-      "description": "Indian investors can explore buying Anthropic shares after its Nasdaq listing through overseas brokerage accounts and international investment platforms.",
-      "link": "https://www.financialexpress.com/market/global-markets/anthropic-ipo-explained-83-share-price-1-5-trillion-valuation-and-who-controls-it/4388748/",
-      "press": "The Financial Express",
-      "pubDate": "2026-11-19T21:36:46+09:00",
-      "date": "2026-11-19",
-      "category": "market",
-      "companies": [
-        "거래소·규제"
-      ]
-    },
-    {
-      "title": "Futu Announces Third Quarter 2026 Unaudited Financial Results",
-      "description": "HONG KONG, Nov. 19, 2026 (GLOBE NEWSWIRE) -- Futu Holdings Limited ('Futu” or the 'Company”) (Nasdaq: FUTU), a leading tech-driven online brokerage and wealth management platform, today announced its unaudited financial results for the third quarter ended September 30, 2026.",
-      "link": "https://www.manilatimes.net/2026/11/19/tmt-newswire/globenewswire/futu-announces-third-quarter-2026-unaudited-financial-results/2473810",
-      "press": "The Manila Times",
-      "pubDate": "2026-11-19T17:09:02+09:00",
-      "date": "2026-11-19",
-      "category": "market",
-      "companies": [
-        "거래소·규제"
-      ]
-    },
-    {
-      "title": "Marcus & Millichap Brokers CA$170.7 Million Seniors Housing Sale in Ottawa",
-      "description": "OTTAWA, Ontario -- Marcus & Millichap (NYSE:MMI), a leading commercial real estate brokerage firm specializing in investment sales, financing,",
-      "link": "https://www.brantfordexpositor.ca/press-releases/business-wire/marcus-millichap-brokers-ca170-7-million-seniors-housing-sale-in-ottawa/",
-      "press": "The Expositor",
-      "pubDate": "2026-11-17T01:09:00+09:00",
-      "date": "2026-11-17",
       "category": "market",
       "companies": [
         "거래소·규제"
