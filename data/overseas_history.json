@@ -1,15 +1,27 @@
 {
-  "lastUpdated": "2026-12-16T16:37:16Z",
+  "lastUpdated": "2026-12-16T23:43:17Z",
   "source": "GNews.io",
   "retentionDays": 60,
-  "count": 300,
+  "count": 301,
   "news": [
+    {
+      "title": "Waton Financial Limited Announces Release of MoTA 3.1, with Upgrades to the Investor Platform and Creator Center",
+      "description": "HONG KONG, Dec. 16, 2026 /PRNewswire/ -- Waton Financial Limited (NASDAQ: WTF) ('Waton' or the 'Company'), a provider of securities brokerage and financial technology services, today announced the release of version 3.1 of MoTA, the group's flagship Human-AI Collaborative Investment System. The upgrade is designed to make it easier for investors to find and compare AI agents ('Agents'), review trade proposals, and assess team performance. It is also expected to give creators more room to showcase their Agents and enable them to set subscription allowances based on the number of analyses or runs included.",
+      "link": "https://www.manilatimes.net/2026/12/16/tmt-newswire/pr-newswire/waton-financial-limited-announces-release-of-mota-31-with-upgrades-to-the-investor-platform-and-creator-center/2491222",
+      "press": "The Manila Times",
+      "pubDate": "2026-12-16T18:31:48+09:00",
+      "date": "2026-12-16",
+      "category": "market",
+      "companies": [
+        "거래소·규제"
+      ]
+    },
     {
       "title": "WisdomTree receives SEC no-action for tokenized core stock market ETF",
       "description": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
       "link": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
       "press": "CNBC",
-      "pubDate": "2026-12-16T06:48:00+09:00",
+      "pubDate": "2026-12-15T21:48:00+00:00",
       "date": "2026-12-16",
       "category": "theme",
       "companies": [
@@ -21,7 +33,7 @@
       "description": "Blockrail, a new infrastructure company built for trading and AI agents, launched today on Robinhood Chain with Rail Feed",
       "link": "https://cointelegraph.com/press-releases/blockrail-launches-to-provide-infrastructure-for-next-gen-trading-apps-and-agents",
       "press": "Cointelegraph",
-      "pubDate": "2026-12-16T03:00:00+09:00",
+      "pubDate": "2026-12-15T18:00:00+00:00",
       "date": "2026-12-16",
       "category": "broker",
       "companies": [
