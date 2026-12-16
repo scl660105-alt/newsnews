@@ -1,8 +1,32 @@
 {
-  "lastUpdated": "2026-12-16T05:29:51Z",
+  "lastUpdated": "2026-12-16T16:37:16Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
   "count": 29,
   "news": [
+    {
+      "title": "WisdomTree receives SEC no-action for tokenized core stock market ETF",
+      "description": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
+      "link": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+      "press": "CNBC",
+      "pubDate": "2026-12-16T06:48:00+09:00",
+      "date": "2026-12-16",
+      "category": "theme",
+      "companies": [
+        "업계테마"
+      ]
+    },
+    {
+      "title": "Blockrail launches to provide infrastructure for next-gen trading apps and agents",
+      "description": "Blockrail, a new infrastructure company built for trading and AI agents, launched today on Robinhood Chain with Rail Feed",
+      "link": "https://cointelegraph.com/press-releases/blockrail-launches-to-provide-infrastructure-for-next-gen-trading-apps-and-agents",
+      "press": "Cointelegraph",
+      "pubDate": "2026-12-16T03:00:00+09:00",
+      "date": "2026-12-16",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
     {
       "title": "Perpetuals Launches Barrier Options in Europe to Address Retail Trading Losses",
       "description": "Nasdaq-listed Perpetuals launches barrier options across 30 European countries, targeting retail trading losses amid regulatory scrutiny of leveraged crypto trading.",
@@ -184,18 +208,6 @@
       ]
     },
     {
-      "title": "SC rejects Duterte, 2 other petitions on impeachment vote threshold",
-      "description": "MANILA, Philippines — The Supreme Court (SC) rejected the consolidated petitions of Vice President Sara Duterte and Senators Robinhood Padilla and Christopher Lawrence Go challenging the Senate’s method of determining the two-thirds vote needed to convict her in her impeachment trial.",
-      "link": "https://www.manilatimes.net/2026/12/09/news/sc-rejects-duterte-2-other-petitions-on-impeachment-vote-threshold/2486582",
-      "press": "The Manila Times",
-      "pubDate": "2026-12-09T18:16:00+09:00",
-      "date": "2026-12-09",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
-      ]
-    },
-    {
       "title": "Your trading app already offers 24-hour trading, but it's not the same as Wall Street's new 23-hour session. Here's the difference",
       "description": "23-hour stock trading has begun with Nasdaq and four other U.S. exchanges moving to a 23/5 schedule from December 6. The change adds overnight exchange trading from 9 p.m. to around 4 a.m. ET. Robinhood, Schwab and Webull already offer separate overnight services. Investors must check broker access, eligible stocks, trading prices and settlement rules before placing orders.",
       "link": "https://economictimes.indiatimes.com/world/business/your-trading-app-already-offers-24-hour-trading-but-its-not-the-same-as-wall-streets-new-23-hour-session-heres-the-difference/articleshow/136536396.cms",
@@ -266,18 +278,6 @@
       "category": "market",
       "companies": [
         "거래소·규제"
-      ]
-    },
-    {
-      "title": "Injective Pushes SEC to Extend Tokenized Stocks to Orderbooks",
-      "description": "Injective urges the SEC to extend its tokenized stock framework to on-chain orderbooks, arguing they match AMMs on investor protection.",
-      "link": "https://coingape.com/injective-pushes-sec-to-extend-tokenized-stock-framework-to-on-chain-orderbooks/",
-      "press": "CoinGape",
-      "pubDate": "2026-11-27T01:40:20+09:00",
-      "date": "2026-11-27",
-      "category": "theme",
-      "companies": [
-        "업계테마"
       ]
     },
     {

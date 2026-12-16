@@ -1,15 +1,39 @@
 {
-  "lastUpdated": "2026-12-16T05:29:51Z",
+  "lastUpdated": "2026-12-16T16:37:16Z",
   "source": "GNews.io",
   "retentionDays": 60,
-  "count": 298,
+  "count": 300,
   "news": [
+    {
+      "title": "WisdomTree receives SEC no-action for tokenized core stock market ETF",
+      "description": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
+      "link": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+      "press": "CNBC",
+      "pubDate": "2026-12-16T06:48:00+09:00",
+      "date": "2026-12-16",
+      "category": "theme",
+      "companies": [
+        "업계테마"
+      ]
+    },
+    {
+      "title": "Blockrail launches to provide infrastructure for next-gen trading apps and agents",
+      "description": "Blockrail, a new infrastructure company built for trading and AI agents, launched today on Robinhood Chain with Rail Feed",
+      "link": "https://cointelegraph.com/press-releases/blockrail-launches-to-provide-infrastructure-for-next-gen-trading-apps-and-agents",
+      "press": "Cointelegraph",
+      "pubDate": "2026-12-16T03:00:00+09:00",
+      "date": "2026-12-16",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
     {
       "title": "Perpetuals Launches Barrier Options in Europe to Address Retail Trading Losses",
       "description": "Nasdaq-listed Perpetuals launches barrier options across 30 European countries, targeting retail trading losses amid regulatory scrutiny of leveraged crypto trading.",
       "link": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts",
       "press": "Cointelegraph",
-      "pubDate": "2026-12-15T20:30:00+09:00",
+      "pubDate": "2026-12-15T11:30:00+00:00",
       "date": "2026-12-15",
       "category": "market",
       "companies": [
@@ -21,7 +45,7 @@
       "description": "MANILA, Philippines — Senators Robinhood Padilla and Christopher “Bong” Go have asked the Supreme Court to reconsider its December 9 ruling on the Senate’s constitutional power to decide the impeachment case against Vice President Sara Duterte, warning that allowing the proceedings to continue could lead to an unconstitutional conviction.",
       "link": "https://www.manilatimes.net/2026/12/15/news/padilla-go-ask-supreme-court-to-stop-senate-verdict/2490160",
       "press": "The Manila Times",
-      "pubDate": "2026-12-15T12:55:00+09:00",
+      "pubDate": "2026-12-15T03:55:00+00:00",
       "date": "2026-12-15",
       "category": "broker",
       "companies": [
@@ -33,7 +57,7 @@
       "description": "MANILA: Vice President Sara Duterte and her allies, Senators Robinhood Padilla and Christopher \"Bong\" Go, have filed a \"very urgent\" motion for the Supreme Court to reverse its earlier ruling that defers to the Senate all matters on impeachment rules.",
       "link": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/15/philippine-vp-duterte-asks-supreme-court-to-reverse-conviction-threshold-ruling-days-before-judgment-day",
       "press": "The Star",
-      "pubDate": "2026-12-15T09:00:00+09:00",
+      "pubDate": "2026-12-15T00:00:00+00:00",
       "date": "2026-12-15",
       "category": "broker",
       "companies": [
