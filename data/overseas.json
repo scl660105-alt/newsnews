@@ -1,8 +1,44 @@
 {
-  "lastUpdated": "2026-12-15T09:57:32Z",
+  "lastUpdated": "2026-12-16T05:29:51Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
-  "count": 28,
+  "count": 29,
   "news": [
+    {
+      "title": "Perpetuals Launches Barrier Options in Europe to Address Retail Trading Losses",
+      "description": "Nasdaq-listed Perpetuals launches barrier options across 30 European countries, targeting retail trading losses amid regulatory scrutiny of leveraged crypto trading.",
+      "link": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts",
+      "press": "Cointelegraph",
+      "pubDate": "2026-12-15T20:30:00+09:00",
+      "date": "2026-12-15",
+      "category": "market",
+      "companies": [
+        "거래소·규제"
+      ]
+    },
+    {
+      "title": "Padilla, Go ask Supreme Court to stop Senate verdict",
+      "description": "MANILA, Philippines — Senators Robinhood Padilla and Christopher “Bong” Go have asked the Supreme Court to reconsider its December 9 ruling on the Senate’s constitutional power to decide the impeachment case against Vice President Sara Duterte, warning that allowing the proceedings to continue could lead to an unconstitutional conviction.",
+      "link": "https://www.manilatimes.net/2026/12/15/news/padilla-go-ask-supreme-court-to-stop-senate-verdict/2490160",
+      "press": "The Manila Times",
+      "pubDate": "2026-12-15T12:55:00+09:00",
+      "date": "2026-12-15",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
+    {
+      "title": "Philippine VP Duterte asks Supreme Court to reverse conviction threshold ruling days before judgment day",
+      "description": "MANILA: Vice President Sara Duterte and her allies, Senators Robinhood Padilla and Christopher \"Bong\" Go, have filed a \"very urgent\" motion for the Supreme Court to reverse its earlier ruling that defers to the Senate all matters on impeachment rules.",
+      "link": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/15/philippine-vp-duterte-asks-supreme-court-to-reverse-conviction-threshold-ruling-days-before-judgment-day",
+      "press": "The Star",
+      "pubDate": "2026-12-15T09:00:00+09:00",
+      "date": "2026-12-15",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
     {
       "title": "Tokenized US stocks in 2026: Where the liquidity actually comes from",
       "description": "Discover where tokenized US stocks get their liquidity in 2026 and how Kraken, Bitget, Robinhood, and Coinbase compare across different trading models.",
@@ -166,25 +202,10 @@
       "press": "The Economic Times",
       "pubDate": "2026-12-08T03:30:00+09:00",
       "date": "2026-12-08",
-      "category": "broker",
+      "category": "theme",
       "companies": [
-        "Schwab",
-        "Robinhood",
-        "Webull",
         "업계테마",
         "거래소·규제"
-      ]
-    },
-    {
-      "title": "Interactive Brokers Adds US Exchange Routing to Overnight Trading, Enhancing Liquidity for 24/5 Stock Trading",
-      "description": "GREENWICH, Conn. -- Interactive Brokers (Nasdaq: IBKR), an automated global broker, today announced that it has added routing to US stock exchanges during",
-      "link": "https://www.brantfordexpositor.ca/press-releases/business-wire/interactive-brokers-adds-us-exchange-routing-to-overnight-trading-enhancing-liquidity-for-24-5-stock-trading/",
-      "press": "The Expositor",
-      "pubDate": "2026-12-08T00:09:18+09:00",
-      "date": "2026-12-08",
-      "category": "broker",
-      "companies": [
-        "Interactive Brokers"
       ]
     },
     {
@@ -326,18 +347,6 @@
       "press": "The Manila Times",
       "pubDate": "2026-11-19T17:09:02+09:00",
       "date": "2026-11-19",
-      "category": "market",
-      "companies": [
-        "거래소·규제"
-      ]
-    },
-    {
-      "title": "Marcus & Millichap Brokers CA$170.7 Million Seniors Housing Sale in Ottawa",
-      "description": "OTTAWA, Ontario -- Marcus & Millichap (NYSE:MMI), a leading commercial real estate brokerage firm specializing in investment sales, financing,",
-      "link": "https://www.brantfordexpositor.ca/press-releases/business-wire/marcus-millichap-brokers-ca170-7-million-seniors-housing-sale-in-ottawa/",
-      "press": "The Expositor",
-      "pubDate": "2026-11-17T01:09:00+09:00",
-      "date": "2026-11-17",
       "category": "market",
       "companies": [
         "거래소·규제"
