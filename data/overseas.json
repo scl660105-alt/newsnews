@@ -1,8 +1,20 @@
 {
-  "lastUpdated": "2026-12-16T23:43:17Z",
+  "lastUpdated": "2026-12-17T04:19:50Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
   "count": 29,
   "news": [
+    {
+      "title": "Coinbase Launches 11 IShares ETF Tokens Including IBIT",
+      "description": "Coinbase added 11 tokens referencing BlackRock’s iShares ETFs to its tokenized stock lineup on Base, each backed by an ETF share in custody, and said its tokenized stocks have passed $11 billion in trading volume since August.",
+      "link": "https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking",
+      "press": "Bitcoin Magazine",
+      "pubDate": "2026-12-16T23:58:00+09:00",
+      "date": "2026-12-16",
+      "category": "theme",
+      "companies": [
+        "업계테마"
+      ]
+    },
     {
       "title": "Waton Financial Limited Announces Release of MoTA 3.1, with Upgrades to the Investor Platform and Creator Center",
       "description": "HONG KONG, Dec. 16, 2026 /PRNewswire/ -- Waton Financial Limited (NASDAQ: WTF) ('Waton' or the 'Company'), a provider of securities brokerage and financial technology services, today announced the release of version 3.1 of MoTA, the group's flagship Human-AI Collaborative Investment System. The upgrade is designed to make it easier for investors to find and compare AI agents ('Agents'), review trade proposals, and assess team performance. It is also expected to give creators more room to showcase their Agents and enable them to set subscription allowances based on the number of analyses or runs included.",
@@ -266,18 +278,6 @@
       "category": "market",
       "companies": [
         "거래소·규제"
-      ]
-    },
-    {
-      "title": "Bitget's Reality Surpasses Robinhood Among Top Tokenized Stock Issuers With $200 Million in AUM",
-      "description": "Reality, a tokenized equities platform within the Bitget ecosystem, has surpassed Robinhood to rank among the five largest issuers of tokenized stocks by assets under management, with its on-chain market capitalization reaching $200 million.",
-      "link": "https://u.today/bitgets-reality-surpasses-robinhood-among-top-tokenized-stock-issuers-with-200-million-in-aum",
-      "press": "U.Today",
-      "pubDate": "2026-11-30T23:00:00+09:00",
-      "date": "2026-11-30",
-      "category": "theme",
-      "companies": [
-        "업계테마"
       ]
     },
     {
