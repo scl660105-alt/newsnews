@@ -1,8 +1,33 @@
 {
-  "lastUpdated": "2026-12-19T03:35:29Z",
+  "lastUpdated": "2026-12-19T11:23:19Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
-  "count": 29,
+  "count": 28,
   "news": [
+    {
+      "title": "SEC Relief Advances Bullish’s Stock Tokenization Plans",
+      "description": "SEC staff issued no-action relief for Equiniti’s tokenization program, paving the way for real-time transfers between brokerage accounts and digital wallets.",
+      "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
+      "press": "Cointelegraph",
+      "pubDate": "2026-12-19T05:42:03+09:00",
+      "date": "2026-12-19",
+      "category": "theme",
+      "companies": [
+        "업계테마",
+        "거래소·규제"
+      ]
+    },
+    {
+      "title": "Robinhood released a Muse connector - and plugins for ChatGPT and Grok Bot - as part of a push for “agentic trading.”",
+      "description": "With Muse and ChatGPT, a human must approve any agentic trades, but on Grok Bot, you can decide if human approval is required, according to Robinhood.\n[Media: https://twitter.com/RobinhoodApp/status/2133925258767827337/mediaviewer?source=profile]",
+      "link": "https://www.theverge.com/tech/1059380/robinhood-released-a-muse-connector-and-plugins-for-chatgpt-and-grok-bot-as-part-of-a-push-for-agentic-trading",
+      "press": "The Verge",
+      "pubDate": "2026-12-19T04:27:58+09:00",
+      "date": "2026-12-19",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
     {
       "title": "Interactive Brokers Launches Weekend Trading, Extending US Stock Trading to 24/7",
       "description": "Clients can now trade nearly 13,000 eligible US stocks and ETFs on Saturdays and Sundays, completing IBKR's around-the-clock trading week GREENWICH, Conn.",
@@ -123,18 +148,6 @@
       "category": "market",
       "companies": [
         "거래소·규제"
-      ]
-    },
-    {
-      "title": "Robinhood Applies for National Trust Bank Charter for Crypto Custody",
-      "description": "Robinhood Markets has applied to the Office of the Comptroller of the Currency for a national trust bank charter to hold crypto for its customers. The OCC's",
-      "link": "https://www.europesays.com/3448637/",
-      "press": "EUROPE SAYS",
-      "pubDate": "2026-12-17T13:17:07+09:00",
-      "date": "2026-12-17",
-      "category": "broker",
-      "companies": [
-        "Robinhood"
       ]
     },
     {
@@ -271,18 +284,6 @@
       ]
     },
     {
-      "title": "AMC CEO urges SEC to require company approval for tokenized stock trading",
-      "description": "AMC CEO Adam Aron has urged the SEC to require written issuer consent for tokenized stocks and introduce stronger safeguards for companies and investors.",
-      "link": "https://crypto.news/amc-ceo-urges-sec-to-require-company-approval-for-tokenized-stock-trading/",
-      "press": "Crypto News",
-      "pubDate": "2026-12-02T16:23:36+09:00",
-      "date": "2026-12-02",
-      "category": "theme",
-      "companies": [
-        "업계테마"
-      ]
-    },
-    {
       "title": "Anthropic expected to join Nasdaq 100, JP Morgan says",
       "description": "Anthropic is expected to be added to the Nasdaq 100 later this month, potentially prompting index-tracking funds to buy about $12.7 billion of its shares, J.P. Morgan said. The brokerage expects cloud infrastructure firm CoreWeave to be removed from the index.",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/anthropic-expected-to-join-nasdaq-100-jp-morgan-says/articleshow/136339832.cms",
@@ -337,18 +338,6 @@
       "press": "The Manila Times",
       "pubDate": "2026-11-24T20:38:47+09:00",
       "date": "2026-11-24",
-      "category": "market",
-      "companies": [
-        "거래소·규제"
-      ]
-    },
-    {
-      "title": "Got Anthropic shares at $83? When ANT stock will reach your brokerage account and the broker rule that could cost you future IPOs",
-      "description": "Anthropic IPO price (ANT stock): Anthropic made its Nasdaq debut under the ticker ANT at $83 a share, putting its market value at about $1.10 trillion. The $81.34 billion IPO is the largest on record. Pre-trading perpetual futures pointed to $104, but those contracts were not actual shares. IPO allocations are scheduled to settle November 20. Investors selling within 30 days should check their broker's rules, which may restrict access to future IPOs.",
-      "link": "https://economictimes.indiatimes.com/world/us/got-anthropic-shares-at-83-when-ant-stock-will-reach-your-brokerage-account-and-the-broker-rule-that-could-cost-you-future-ipos/articleshow/135997985.cms",
-      "press": "The Economic Times",
-      "pubDate": "2026-11-20T02:40:00+09:00",
-      "date": "2026-11-20",
       "category": "market",
       "companies": [
         "거래소·규제"

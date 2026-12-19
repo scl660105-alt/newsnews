@@ -1,9 +1,34 @@
 {
-  "lastUpdated": "2026-12-19T03:35:29Z",
+  "lastUpdated": "2026-12-19T11:23:19Z",
   "source": "GNews.io",
   "retentionDays": 60,
-  "count": 307,
+  "count": 309,
   "news": [
+    {
+      "title": "SEC Relief Advances Bullish’s Stock Tokenization Plans",
+      "description": "SEC staff issued no-action relief for Equiniti’s tokenization program, paving the way for real-time transfers between brokerage accounts and digital wallets.",
+      "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
+      "press": "Cointelegraph",
+      "pubDate": "2026-12-19T05:42:03+09:00",
+      "date": "2026-12-19",
+      "category": "theme",
+      "companies": [
+        "업계테마",
+        "거래소·규제"
+      ]
+    },
+    {
+      "title": "Robinhood released a Muse connector - and plugins for ChatGPT and Grok Bot - as part of a push for “agentic trading.”",
+      "description": "With Muse and ChatGPT, a human must approve any agentic trades, but on Grok Bot, you can decide if human approval is required, according to Robinhood.\n[Media: https://twitter.com/RobinhoodApp/status/2133925258767827337/mediaviewer?source=profile]",
+      "link": "https://www.theverge.com/tech/1059380/robinhood-released-a-muse-connector-and-plugins-for-chatgpt-and-grok-bot-as-part-of-a-push-for-agentic-trading",
+      "press": "The Verge",
+      "pubDate": "2026-12-19T04:27:58+09:00",
+      "date": "2026-12-19",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
     {
       "title": "Interactive Brokers Launches Weekend Trading, Extending US Stock Trading to 24/7",
       "description": "Clients can now trade nearly 13,000 eligible US stocks and ETFs on Saturdays and Sundays, completing IBKR's around-the-clock trading week GREENWICH, Conn.",
