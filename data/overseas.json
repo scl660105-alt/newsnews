@@ -1,8 +1,20 @@
 {
-  "lastUpdated": "2026-12-19T20:48:17Z",
+  "lastUpdated": "2026-12-20T03:17:45Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
-  "count": 28,
+  "count": 29,
   "news": [
+    {
+      "title": "Solana Flips Ethereum and BNB Chain in Tokenized Stock Wallet Growth",
+      "description": "Solana records an increase of about 5,200 in the number of wallets holding tokenized stocks in the last day after recording impressive growth this year.",
+      "link": "https://u.today/solana-flips-ethereum-and-bnb-chain-in-tokenized-stock-wallet-growth",
+      "press": "U.Today",
+      "pubDate": "2026-12-19T23:53:23+09:00",
+      "date": "2026-12-19",
+      "category": "theme",
+      "companies": [
+        "업계테마"
+      ]
+    },
     {
       "title": "SEC Stock Tokenization Relief, Bitcoin and Ethereum Quantum Upgrades",
       "description": "Today in crypto, SEC staff issued no-action relief for Bullish and Equiniti’s stock tokenization program, while Bitcoin and Ethereum weighed quantum security changes.",
@@ -29,7 +41,7 @@
       ]
     },
     {
-      "title": "Robinhood released a Muse connector - and plugins for ChatGPT and Grok Bot - as part of a push for “agentic trading.”",
+      "title": "Robinhood pushes agentic AI trading with new connections for Muse, Grok, and ChatGPT.",
       "description": "With Muse and ChatGPT, a human must approve any agentic trades, but on Grok Bot, you can decide if human approval is required, according to Robinhood.\n[Media: https://twitter.com/RobinhoodApp/status/2133925258767827337/mediaviewer?source=profile]",
       "link": "https://www.theverge.com/tech/1059380/robinhood-released-a-muse-connector-and-plugins-for-chatgpt-and-grok-bot-as-part-of-a-push-for-agentic-trading",
       "press": "The Verge",
@@ -277,9 +289,8 @@
       "press": "The Economic Times",
       "pubDate": "2026-12-08T03:30:00+09:00",
       "date": "2026-12-08",
-      "category": "theme",
+      "category": "market",
       "companies": [
-        "업계테마",
         "거래소·규제"
       ]
     },
