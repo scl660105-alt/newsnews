@@ -1,8 +1,20 @@
 {
-  "lastUpdated": "2026-12-20T20:59:34Z",
+  "lastUpdated": "2026-12-21T03:39:48Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
-  "count": 28,
+  "count": 29,
   "news": [
+    {
+      "title": "Ethereum Wallets, SEC Stock Tokenization Relief, Bitcoin Quantum Upgrade",
+      "description": "Today in crypto, Ethereum wallets getting upgrades, SEC staff issued no-action relief for Bullish and Equiniti’s stock tokenization program, while Bitcoin weighed quantum security changes.",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "press": "Cointelegraph",
+      "pubDate": "2026-12-20T21:15:00+09:00",
+      "date": "2026-12-20",
+      "category": "theme",
+      "companies": [
+        "업계테마"
+      ]
+    },
     {
       "title": "Solana Flips Ethereum and BNB Chain in Tokenized Stock Wallet Growth",
       "description": "Solana records an increase of about 5,200 in the number of wallets holding tokenized stocks in the last day after recording impressive growth this year.",
@@ -277,9 +289,8 @@
       "press": "The Economic Times",
       "pubDate": "2026-12-08T03:30:00+09:00",
       "date": "2026-12-08",
-      "category": "theme",
+      "category": "market",
       "companies": [
-        "업계테마",
         "거래소·규제"
       ]
     },
