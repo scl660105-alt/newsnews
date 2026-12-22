@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-21T23:58:12Z",
+  "lastUpdated": "2026-12-22T05:54:38Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
-  "count": 29,
+  "count": 28,
   "news": [
     {
       "title": "Tiger Brokers Launches US Weekend Equities Trading, Expanding Round-the-Clock Market Access",
@@ -13,18 +13,6 @@
       "category": "market",
       "companies": [
         "거래소·규제"
-      ]
-    },
-    {
-      "title": "Ethereum Wallets, SEC Stock Tokenization Relief, Bitcoin Quantum Upgrade",
-      "description": "Today in crypto, Ethereum wallets getting upgrades, SEC staff issued no-action relief for Bullish and Equiniti’s stock tokenization program, while Bitcoin weighed quantum security changes.",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "press": "Cointelegraph",
-      "pubDate": "2026-12-20T21:15:00+09:00",
-      "date": "2026-12-20",
-      "category": "theme",
-      "companies": [
-        "업계테마"
       ]
     },
     {
@@ -59,6 +47,18 @@
       "press": "The Verge",
       "pubDate": "2026-12-19T04:27:58+09:00",
       "date": "2026-12-19",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
+    {
+      "title": "Musk, SpaceX begin distributing shares to millions of children in US",
+      "description": "PALM BEACH, Florida, Dec ⁠21 (Reuters) - Elon Musk and his SpaceX company began depositing shares worth roughly $2.8 billion into the investment ⁠accounts of 9.2 million American children on Monday as President Donald Trump urged more families ‌to claim the accounts established under his signature tax and spending law. SpaceX, the rocket and satellite company led by Musk, pledged last month to donate one share of its stock to every Trump Account, with Musk personally matching the contribution. The two shares had ​a combined value of about $304 in midday trading on Monday. At ⁠that price, the pledge could exceed $20 billion ⁠if all eligible accounts are claimed. The tax-advantaged accounts are designed to help American children under 18 build wealth ⁠through ‌stock market investments. Children born between 2025 and 2028 qualify for a one-time $1,000 federal contribution, while families can contribute up to $5,000 annually. Nearly six months after the program's launch, most of the more than ⁠70 million accounts remain unclaimed, according to figures shared by the ​White House. Some parents are ‌unaware of the program, while others worry about losing government benefits or are reluctant to sign ⁠up for an initiative ​bearing Trump's name. \"This afternoon, we're encouraging every parent to claim your child's Trump account today,\" Trump said at a roundtable at his Mar-a-Lago resort in Florida, where he was joined by Treasury Secretary Scott Bessent, Republican Senator Ted Cruz and ⁠several business executives. IRS CEO Frank Bisignano said more than $13 billion ​had been deposited into the accounts to date. Musk has said additional shares will be distributed monthly as more parents activate their children's accounts. In a post on X on Monday, he urged parents to report any problems receiving ⁠the shares, promising to \"address them right away.\" Dell Technologies founder Michael Dell, who along with his wife, Susan, contributed $6.25 billion to provide $250 each to 25 million children, said late last month that more than 90% of the accounts they had funded remained unclaimed. Unlike the Dells' contributions, which are invested regardless of whether parents have activated ​the accounts, the donations from Musk and SpaceX are contingent on families ⁠claiming them. At Monday's event, Uber, Fannie Mae and Freddie Mac announced plans to match the government's $1,000 contribution for eligible ​children. Robinhood CEO Vlad Tenev, whose company has also pledged to match ‌the federal contribution, said parents could claim their children's ​accounts in less than five minutes without filling out paperwork or paying fees.",
+      "link": "https://www.thestar.com.my/tech/tech-news/2026/12/22/musk-spacex-begin-distributing-shares-to-millions-of-children-in-us",
+      "press": "The Star",
+      "pubDate": "2026-12-18T09:00:00+09:00",
+      "date": "2026-12-18",
       "category": "broker",
       "companies": [
         "Robinhood"
@@ -154,19 +154,6 @@
       "link": "https://www.investors.com/news/thinkorswim-outage-charles-schwab-trading-platform-schw-stock/",
       "press": "Investor's Business Daily",
       "pubDate": "2026-12-17T22:53:13+09:00",
-      "date": "2026-12-17",
-      "category": "broker",
-      "companies": [
-        "Charles Schwab",
-        "Schwab"
-      ]
-    },
-    {
-      "title": "Charles Schwab UK MD: Wall Street has long gone global, and its trading hours have finally caught up",
-      "description": "Overnight trading is here. Liquidity isn't, yet.",
-      "link": "https://fortune.com/2026/12/17/schwab-uk-23-hour-trading-nasdaq-nyse-international-investors/",
-      "press": "Fortune",
-      "pubDate": "2026-12-17T17:00:00+09:00",
       "date": "2026-12-17",
       "category": "broker",
       "companies": [
@@ -301,8 +288,9 @@
       "press": "The Economic Times",
       "pubDate": "2026-12-08T03:30:00+09:00",
       "date": "2026-12-08",
-      "category": "market",
+      "category": "theme",
       "companies": [
+        "업계테마",
         "거래소·규제"
       ]
     },
