@@ -1,8 +1,20 @@
 {
-  "lastUpdated": "2026-12-22T22:41:38Z",
+  "lastUpdated": "2026-12-23T04:29:45Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
   "count": 28,
   "news": [
+    {
+      "title": "Robinhood CEO says the American dream was a house. Now it’s a stock account you get at birth",
+      "description": "Robinhood CEO Vlad Tenev says Trump Accounts are the new American dream, as the median first-time homebuyer hits 40 and the company eyes future customers.",
+      "link": "https://fortune.com/2026/12/22/robinhood-ceo-vlad-tenev-trump-accounts-new-american-dream/",
+      "press": "Fortune",
+      "pubDate": "2026-12-22T23:00:32+09:00",
+      "date": "2026-12-22",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
     {
       "title": "Tiger Brokers Launches US Weekend Equities Trading, Expanding Round-the-Clock Market Access",
       "description": "Powered by Bruce ATS, Tiger Brokers is among the first online brokers to go live with weekend trading in US-listed stocks and ETFsWeekend trading builds on Tiger's 24/5 US stock trading service, extended-hours US equity options trading, bringing clients closer to continuous access to US equity marketsThe service went live on 19 December 2026 (SGT) on the Tiger Trade and TradeUP apps and is initially available to eligible clients in Singapore, Australia, New Zealand and the US.SINGAPORE, Dec. 21, 2026 /PRNewswire/ -- Tiger Brokers (Nasdaq: TIGR), a leading online brokerage firm focusing on global investors, has launched weekend trading in select US-listed stocks and ETFs by connecting to Bruce ATS' market data feed for 24/7 access to US equities. The service went live on Saturday, 19 December 2026 (SGT), for eligible clients in Singapore, Australia, New Zealand and the US.",
@@ -146,19 +158,6 @@
       "category": "broker",
       "companies": [
         "Interactive Brokers"
-      ]
-    },
-    {
-      "title": "Thinkorswim Trading Platform Suffers First Major Outage",
-      "description": "Thinkorswim is experiencing technical difficulties for the second day in a row as Charles Schwab's trading platform faces outage.",
-      "link": "https://www.investors.com/news/thinkorswim-outage-charles-schwab-trading-platform-schw-stock/",
-      "press": "Investor's Business Daily",
-      "pubDate": "2026-12-17T22:53:13+09:00",
-      "date": "2026-12-17",
-      "category": "broker",
-      "companies": [
-        "Charles Schwab",
-        "Schwab"
       ]
     },
     {
