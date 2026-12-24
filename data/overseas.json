@@ -1,8 +1,32 @@
 {
-  "lastUpdated": "2026-12-24T04:36:48Z",
+  "lastUpdated": "2026-12-24T13:05:44Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
   "count": 29,
   "news": [
+    {
+      "title": "MIRA Pharmaceuticals Announces Reverse Stock Split",
+      "description": "Reverse Stock Split Intended to Regain Compliance With Nasdaq’s Minimum Bid Price Requirement, With a Proportional Reduction in Authorized Common Shares and Fractional Shares Rounded Up for Shareholders",
+      "link": "https://www.manilatimes.net/2026/12/24/tmt-newswire/globenewswire/mira-pharmaceuticals-announces-reverse-stock-split/2497073",
+      "press": "The Manila Times",
+      "pubDate": "2026-12-24T06:31:19+09:00",
+      "date": "2026-12-24",
+      "category": "theme",
+      "companies": [
+        "업계테마"
+      ]
+    },
+    {
+      "title": "US Supreme Court Sets January 8 Conference for Prediction Market Petitions",
+      "description": "The U.S. Supreme Court will consider prediction market petitions from New Jersey, Kalshi, Robinhood, and Crypto.com at its January 8 private conference.",
+      "link": "https://igamingreview.com/news/prediction-markets/us-supreme-court-sets-january-8-conference-for-prediction/",
+      "press": "iGaming Review",
+      "pubDate": "2026-12-24T03:26:25+09:00",
+      "date": "2026-12-24",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
     {
       "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
       "description": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
@@ -173,18 +197,6 @@
       ]
     },
     {
-      "title": "Interactive Brokers Launches Weekend Trading, Extending US Stock Trading to 24/7",
-      "description": "Clients can now trade nearly 13,000 eligible US stocks and ETFs on Saturdays and Sundays, completing IBKR's around-the-clock trading week GREENWICH, Conn.",
-      "link": "https://financialpost.com/press-releases/business-wire/interactive-brokers-launches-weekend-trading-extending-us-stock-trading-to-24-7/",
-      "press": "Financial Post",
-      "pubDate": "2026-12-18T00:22:37+09:00",
-      "date": "2026-12-18",
-      "category": "broker",
-      "companies": [
-        "Interactive Brokers"
-      ]
-    },
-    {
       "title": "84% Upside Left? HDFC Sec Upbeat On Orient Electric Stock; Remains Its Top Pick; Check Target Price",
       "description": "The brokerage likes Orient Electric for its industry leading growth, experienced management, healthy balance sheet, strong return ratios, and steadily improving premiumisation and margins.",
       "link": "https://www.ndtvprofit.com/markets/84-upside-left-hdfc-sec-upbeat-on-orient-electric-stock-remains-its-top-pick-check-target-price-12476421",
@@ -287,18 +299,6 @@
       "press": "The Economic Times",
       "pubDate": "2026-12-10T02:37:07+09:00",
       "date": "2026-12-10",
-      "category": "theme",
-      "companies": [
-        "업계테마"
-      ]
-    },
-    {
-      "title": "Cboe and Ondo Explore US Tokenized Stock Trading Venue",
-      "description": "Cboe partnered with Ondo Finance to assess a US trading venue for tokenized stocks and expand overseas investor access to onchain securities.",
-      "link": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue",
-      "press": "Cointelegraph",
-      "pubDate": "2026-12-09T19:01:29+09:00",
-      "date": "2026-12-09",
       "category": "theme",
       "companies": [
         "업계테마"
