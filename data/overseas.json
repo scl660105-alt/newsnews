@@ -1,8 +1,32 @@
 {
-  "lastUpdated": "2026-12-23T22:29:30Z",
+  "lastUpdated": "2026-12-24T04:36:48Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
-  "count": 28,
+  "count": 29,
   "news": [
+    {
+      "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+      "description": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
+      "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+      "press": "Decrypt",
+      "pubDate": "2026-12-23T21:40:51+09:00",
+      "date": "2026-12-23",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
+    {
+      "title": "French Group Wants Paris to Become a Tokenized Stock Hub by 2030",
+      "description": "A French working group has proposed making Paris a European hub for tokenized stocks by 2030 and expanding the EU’s blockchain securities pilot program.",
+      "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group",
+      "press": "Cointelegraph",
+      "pubDate": "2026-12-23T19:44:56+09:00",
+      "date": "2026-12-23",
+      "category": "theme",
+      "companies": [
+        "업계테마"
+      ]
+    },
     {
       "title": "Sotto on SC bid to block VP confirmation: ‘No legal standing’",
       "description": "MANILA, Philippines — Senate President Pro Tempore Vicente “Tito” Sotto III on Wednesday dismissed a last-minute Supreme Court petition filed by Senators Christopher “Bong” Go and Robinhood “Robin” Padilla seeking to stop Congress from confirming his nomination as the country’s 16th vice president, asserting that his colleagues lack legal standing and that judicial interference violates the separation of powers.",
@@ -161,18 +185,6 @@
       ]
     },
     {
-      "title": "Interactive Brokers Launches Weekend Trading, Extending US Stock Trading to 24/7",
-      "description": "Clients can now trade nearly 13,000 eligible US stocks and ETFs on Saturdays and Sundays, completing IBKR's around-the-clock trading week GREENWICH, Conn.",
-      "link": "https://nationalpost.com/press-releases/business-wire/interactive-brokers-launches-weekend-trading-extending-us-stock-trading-to-24-7/",
-      "press": "National Post",
-      "pubDate": "2026-12-18T00:22:35+09:00",
-      "date": "2026-12-18",
-      "category": "broker",
-      "companies": [
-        "Interactive Brokers"
-      ]
-    },
-    {
       "title": "84% Upside Left? HDFC Sec Upbeat On Orient Electric Stock; Remains Its Top Pick; Check Target Price",
       "description": "The brokerage likes Orient Electric for its industry leading growth, experienced management, healthy balance sheet, strong return ratios, and steadily improving premiumisation and margins.",
       "link": "https://www.ndtvprofit.com/markets/84-upside-left-hdfc-sec-upbeat-on-orient-electric-stock-remains-its-top-pick-check-target-price-12476421",
@@ -299,9 +311,8 @@
       "press": "The Economic Times",
       "pubDate": "2026-12-08T03:30:00+09:00",
       "date": "2026-12-08",
-      "category": "theme",
+      "category": "market",
       "companies": [
-        "업계테마",
         "거래소·규제"
       ]
     },
