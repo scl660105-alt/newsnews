@@ -1,8 +1,20 @@
 {
-  "lastUpdated": "2026-12-24T22:25:39Z",
+  "lastUpdated": "2026-12-25T04:16:38Z",
   "source": "GNews.io (https://gnews.io/api/v4/search)",
   "count": 29,
   "news": [
+    {
+      "title": "Citadel Securities, Which Once Paid $22.6 Million For Misleading Clients On Pricing, Takes SEC To Court To Save \"Best Price\" Rule",
+      "description": "Goldman, Jane Street, Robinhood and Hudson River all told the SEC to scrap the \"best price\" rule. One market maker is going to court to save it. Guess which",
+      "link": "https://www.zerohedge.com/markets/citadel-securities-which-once-paid-226-million-misleading-clients-pricing-takes-sec-court",
+      "press": "ZeroHedge",
+      "pubDate": "2026-12-24T23:30:00+09:00",
+      "date": "2026-12-24",
+      "category": "broker",
+      "companies": [
+        "Robinhood"
+      ]
+    },
     {
       "title": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
       "description": "Artificial intelligence tools have proven to be a hit with retail stock traders from New York to Sydney, with more than two million clients of four major brokerages adopting the firms’ chatbots and agents this year.",
@@ -190,18 +202,6 @@
       "link": "https://lfpress.com/press-releases/business-wire/interactive-brokers-launches-weekend-trading-extending-us-stock-trading-to-24-7/",
       "press": "The London Free Press",
       "pubDate": "2026-12-18T00:22:55+09:00",
-      "date": "2026-12-18",
-      "category": "broker",
-      "companies": [
-        "Interactive Brokers"
-      ]
-    },
-    {
-      "title": "Interactive Brokers Launches Weekend Trading, Extending US Stock Trading to 24/7",
-      "description": "Clients can now trade nearly 13,000 eligible US stocks and ETFs on Saturdays and Sundays, completing IBKR's around-the-clock trading week GREENWICH, Conn.",
-      "link": "https://www.thewhig.com/press-releases/business-wire/interactive-brokers-launches-weekend-trading-extending-us-stock-trading-to-24-7/",
-      "press": "The Kingston Whig-Standard",
-      "pubDate": "2026-12-18T00:22:49+09:00",
       "date": "2026-12-18",
       "category": "broker",
       "companies": [
