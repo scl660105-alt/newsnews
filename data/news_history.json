@@ -1,16 +1,511 @@
 {
-  "lastUpdated": "2026-12-25T11:56:35Z",
+  "lastUpdated": "2026-12-25T18:24:46Z",
   "source": "Naver News Search API",
   "retentionDays": 90,
-  "count": 120677,
+  "count": 120714,
   "news": [
+    {
+      "title": "일본은행 임원 “디지털 금융 새 국면”…토큰화 결제 실험 끝냈지만 출...",
+      "description": "미쓰비시UFJ은행(MUFG Bank)·미즈호은행·SMBC 등 3대 은행과 노무라증권, 노무라종합연구소, 토큰화 전문 기업... 하나는 전용 분산원장 위에서 토큰화된 중앙은행 화폐를 직접 발행하는 방안이다. 다른 하나는 일본은행의...",
+      "link": "https://www.wikitree.co.kr/articles/1186474",
+      "originallink": "https://www.wikitree.co.kr/articles/1186474",
+      "press": "",
+      "pubDate": "2026-12-26T03:12:00+09:00",
+      "date": "2026-12-26",
+      "companies": [
+        "하나증권"
+      ]
+    },
+    {
+      "title": "[김영권의 기업 이야기]⑤ 토종 의류 브랜드의 저력",
+      "description": "사진=한국금융경제신문 DB 한국금융경제신문=김영권 기자 | 1980년 9월 23일 서울 이화여대 앞에 두 평... 1998년 8월 미국 투자회사 워버그핀커스로부터 3200만달러의 외자를 유치하고 이듬해 4월...",
+      "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670740",
+      "originallink": "https://www.kfenews.co.kr/news/articleView.html?idxno=670740",
+      "press": "",
+      "pubDate": "2026-12-26T02:06:00+09:00",
+      "date": "2026-12-26",
+      "companies": [
+        "DB금융투자"
+      ]
+    },
+    {
+      "title": "바닥 모를 금값, 올해 30% 추락… “내년 반등” vs “박스권 갇혀”",
+      "description": "하건형 신한투자증권 연구원은 “투자자들은 금을 달러의 대체 자산으로 보는 만큼 달러가 강해지는... 지난달 5대 은행(KB국민, 신한, 하나, 우리, NH농협)의 골드바 판매액은 328억1000만 원으로 1월(900억2000만 원)보다 63.5...",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772606?sid=101",
+      "originallink": "https://www.donga.com/news/Economy/article/all/20261225/135267569/2",
+      "press": "동아일보",
+      "pubDate": "2026-12-26T01:44:00+09:00",
+      "date": "2026-12-26",
+      "companies": [
+        "KB증권",
+        "신한투자증권",
+        "하나증권",
+        "대신증권"
+      ]
+    },
+    {
+      "title": "AI 보안 위협에 비트코인 가격 45% 뚝… 내년 목표가 ‘반토막’",
+      "description": "홍성욱 NH투자증권 연구원은 “비트코인이 금처럼 매수 후 10년, 20년 손대지 않고 묻어둘 수 있는 자산이 아니라는 점이 시장에 각인됐다”면서도 “전통 금융보다 먼저 양자컴퓨터 공격을 막을 보안 체계를 갖추면...",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772593?sid=101",
+      "originallink": "https://www.donga.com/news/Economy/article/all/20261225/135267564/2",
+      "press": "동아일보",
+      "pubDate": "2026-12-26T01:43:00+09:00",
+      "date": "2026-12-26",
+      "companies": [
+        "NH투자증권",
+        "한화투자증권"
+      ]
+    },
+    {
+      "title": "전기차 ‘캐즘’ 딛고 반등 국내 신차 4대 중 1대꼴",
+      "description": "신윤철 키움증권 애널리스트는 “국내 전기차 시장의 국산 브랜드 점유율은 2022년 75%였으나 올해 3분기(7∼9월)에는 55%까지 줄어들었다”며 “국산 브랜드 가격 경쟁력 확보를 위해서는 전기차 생산세액공제액이...",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772581?sid=103",
+      "originallink": "https://www.donga.com/news/Economy/article/all/20261226/135268345/2",
+      "press": "동아일보",
+      "pubDate": "2026-12-26T01:42:00+09:00",
+      "date": "2026-12-26",
+      "companies": [
+        "키움증권",
+        "하나증권"
+      ]
+    },
+    {
+      "title": "외국인 14조 순매도에 사라진 ‘산타 랠리’… 내년 불확실성 이어질듯",
+      "description": "김기백 신한투자증권 연구원은 “매도 압력은 완화됐지만 적극적인 매수 주체 유입이 부족한 상황”이라며 “한산한 연말 증시 이후 내년 1월 실적발표 기간에서 새로운 방향성을 모색할 것”이라고 내다봤다....",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772571?sid=101",
+      "originallink": "https://www.donga.com/news/Economy/article/all/20261225/135268424/2",
+      "press": "동아일보",
+      "pubDate": "2026-12-26T01:42:00+09:00",
+      "date": "2026-12-26",
+      "companies": [
+        "신한투자증권"
+      ]
+    },
+    {
+      "title": "[한국보건산업진흥원 2026년 창업도약패키지 선정기업] 탄탄한 기술력을...",
+      "description": "구체적으로는 신한투자증권, 이지스자산운용과 함께 합작법인을 설립하여 STO(토큰증권) 사업을 함께 전개한 바 있으며, 하나카드 및 우리카드와는 스테이블코인 관련 기술검증을 성공적으로 진행했다. 최근에는 대형...",
+      "link": "https://magazine.hankyung.com/job-joy/article/202612262710d",
+      "originallink": "https://magazine.hankyung.com/job-joy/article/202612262710d",
+      "press": "한국경제",
+      "pubDate": "2026-12-26T01:18:00+09:00",
+      "date": "2026-12-26",
+      "companies": [
+        "신한투자증권",
+        "하나증권"
+      ]
+    },
+    {
+      "title": "칩피크설·금리…주가는 앞당겨 반영했다",
+      "description": "낙관적이지는 않더라도 주식시장을 너무 나쁘게 볼 필요는 없다. 비관론이 많지만 2027년 코스피는 역사적 평균 상승률인 8.8%(배당 제외)를 넘어서는 성과를 나타낼 것으로 기대하고 있다. 김학균 신영증권 리서치센터장",
+      "link": "https://n.news.naver.com/mnews/article/353/0000057771?sid=102",
+      "originallink": "https://www.joongang.co.kr/article/25490912",
+      "press": "중앙일보",
+      "pubDate": "2026-12-26T01:14:00+09:00",
+      "date": "2026-12-26",
+      "companies": [
+        "신영증권"
+      ]
+    },
+    {
+      "title": "존 리 존리의부자학교 대표 \"주식투자 유일한 목적은 노후준비… 직접투...",
+      "description": "유가증권시장(코스피) 지수가 파죽지세로 치솟으며 최초로 9000선을 돌파했다. 하지만 이내 대외 불확실성과... -  2027년 자본시장을 어떻게 전망하나. \"단기 주가지수를 전망하고 맞히려는 행위 자체가 금융이 발달하지...",
+      "link": "https://n.news.naver.com/mnews/article/053/0000064157?sid=101",
+      "originallink": "https://weekly.chosun.com/news/articleView.html?idxno=61094",
+      "press": "조선일보",
+      "pubDate": "2026-12-26T00:50:00+09:00",
+      "date": "2026-12-26",
+      "companies": [
+        "하나증권",
+        "DB금융투자"
+      ]
+    },
+    {
+      "title": "공정위 ‘담합 엄벌주의’… 기업들, 과징금 폭탄에 줄소송",
+      "description": "미래에셋증권·IBK기업은행 등 7사는 형사 고발했다. 거액의 과징금을 물게 된 기업 대부분은 행정소송에 나선다. 기업 입장에서는 수천억~1조원대의 과징금 부과 처분을 그대로 수용하면 주주에게 배임 소송을 당할...",
+      "link": "https://n.news.naver.com/mnews/article/023/0004017613?sid=101",
+      "originallink": "https://www.chosun.com/economy/economy_general/2026/12/26/R7GUAN2SYBEFTPYYZ7R5IO6LD4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "press": "조선일보",
+      "pubDate": "2026-12-26T00:35:00+09:00",
+      "date": "2026-12-26",
+      "companies": [
+        "미래에셋증권"
+      ]
+    },
+    {
+      "title": "반년새 3145兆 증발… 개미들 웃다 울었다",
+      "description": "NH투자증권과 토스증권 집계로 지난 14일 기준 단일종목 레버리지 14종의 손실 투자자 비율은 둘 다 100%였다. 하루 수익률의 두 배만 따라가는 구조 탓에 주가가 오르내리기만 해도 원금이 깎이는 음의 복리 효과가...",
+      "link": "https://n.news.naver.com/mnews/article/023/0004017612?sid=101",
+      "originallink": "https://www.chosun.com/economy/stock-finance/2026/12/26/Y7IDY3FZKVE2TPXTG5FHXJZ5Y4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "press": "조선일보",
+      "pubDate": "2026-12-26T00:35:00+09:00",
+      "date": "2026-12-26",
+      "companies": [
+        "NH투자증권",
+        "토스증권"
+      ]
+    },
+    {
+      "title": "하반기 부진한 리튬주…내년 2분기 반등 기대",
+      "description": "김현수 하나증권 연구원의 보고서에 따르면 올해 5∼6월 ㎏당 22달러까지 올랐던 리튬 가격은 7월부터 하락하기 시작해 지난달 14달러대로 내려앉았다. 고점 대비 36% 이상 떨어진 수준이다. 한 증권사 연구원은 일부...",
+      "link": "http://www.kjdaily.com/article.php?aid=1798212097696365276",
+      "originallink": "http://www.kjdaily.com/article.php?aid=1798212097696365276",
+      "press": "",
+      "pubDate": "2026-12-26T00:24:00+09:00",
+      "date": "2026-12-26",
+      "companies": [
+        "하나증권",
+        "한화투자증권"
+      ]
+    },
+    {
+      "title": "SBI·FPT·GELEX, VIXEX 지분 49% 맞손…베트남 시범 5곳 중 개장은 없다",
+      "description": "이 기간에 허가받은 플랫폼으로 옮겨야 하며 이후 무면허 업체를 통한 거래는 처벌 대상이 된다.VPBank·테크콤뱅크 계열 등 4곳과 경쟁, 5곳 모두 개장 전VIXEX는 시범 사업 후보 5곳 중 하나다. VIX 증권과...",
+      "link": "https://www.wikitree.co.kr/articles/1186463",
+      "originallink": "https://www.wikitree.co.kr/articles/1186463",
+      "press": "",
+      "pubDate": "2026-12-26T00:24:00+09:00",
+      "date": "2026-12-26",
+      "companies": [
+        "하나증권"
+      ]
+    },
+    {
+      "title": "증권사 코스피 전망의 오차…5,500 예상했지만 9,300 돌파",
+      "description": "키움증권(3,500∼4,500), iM증권(3,500∼4,500), 한화투자증권(3,700∼4,500), 한국투자증권(3,900∼4,600), 하나증권(3,750∼4,650)도 상대적으로 보수적인 전망을 내놨다. 연초부터 예상 밖의 상승장이 펼쳐지자 증권사들은...",
+      "link": "http://www.kjdaily.com/article.php?aid=1798211604696356276",
+      "originallink": "http://www.kjdaily.com/article.php?aid=1798211604696356276",
+      "press": "",
+      "pubDate": "2026-12-26T00:16:00+09:00",
+      "date": "2026-12-26",
+      "companies": [
+        "한국투자증권",
+        "NH투자증권",
+        "삼성증권",
+        "KB증권",
+        "키움증권",
+        "신한투자증권",
+        "하나증권",
+        "대신증권",
+        "한화투자증권",
+        "현대차증권"
+      ]
+    },
+    {
+      "title": "국민연금 빼면 제자리…국내 ESG금융 성장세 '주춤'",
+      "description": "3%)이 녹색경제활동 적합성을 판단하는 데 도움이 된다고 응답했지만, 정작 녹색여신비율을 산출하는 기관은 중소기업은행, 한국산업은행, NH농협은행, NH농협생명, 삼성생명, 삼성화재, 삼성증권, NH투자증권...",
+      "link": "https://n.news.naver.com/mnews/article/119/0003170717?sid=101",
+      "originallink": "https://www.dailian.co.kr/news/view/1731708/?sc=Naver",
+      "press": "",
+      "pubDate": "2026-12-26T00:11:00+09:00",
+      "date": "2026-12-26",
+      "companies": [
+        "NH투자증권",
+        "삼성증권"
+      ]
+    },
+    {
+      "title": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선'",
+      "description": "이어 △메리츠증권(4500~8700) △삼성증권(5000~8500) △한국투자증권(4700~8300) △키움증권(4300~8100) △신한투자증권(5000~8000) △하나증권(4300~8000) 순이다. 대신증권은 4300~7500으로 상대적으로 보수적인 전망을 내놨다....",
+      "link": "https://www.theguru.co.kr/news/article.html?no=111455",
+      "originallink": "https://www.theguru.co.kr/news/article.html?no=111455",
+      "press": "",
+      "pubDate": "2026-12-26T00:02:00+09:00",
+      "date": "2026-12-26",
+      "companies": [
+        "한국투자증권",
+        "삼성증권",
+        "KB증권",
+        "키움증권",
+        "신한투자증권",
+        "하나증권",
+        "메리츠증권",
+        "대신증권"
+      ]
+    },
+    {
+      "title": "[주간사모펀드] '10조 굴리는' IMM도 전주행…토종 PEF 지방 거점 확대",
+      "description": "교보증권, 기관전용 사모펀드 운용사업 진출 스틱인베스트먼트, 투자·파트너 조직 리더십 재편 국내 사모펀드(PEF) 업계의 주요 출자자(LP) 확보 경쟁이 지방으로 확대되고 있다. 국민연금에 이어 주요 기관투자자들의...",
+      "link": "https://n.news.naver.com/mnews/article/629/0000565394?sid=101",
+      "originallink": "https://news.tf.co.kr/read/economy/2405439.htm",
+      "press": "",
+      "pubDate": "2026-12-26T00:01:00+09:00",
+      "date": "2026-12-26",
+      "companies": [
+        "교보증권"
+      ]
+    },
+    {
+      "title": "세레브라스, 고점 대비 66% 급락…월가 평균 목표주가 상향",
+      "description": "증권사별 목표주가는 바클레이스 280달러, 모건스탠리 178달러, 서스퀘하나 150달러, 캐너코드 제뉴이티 105달러 등이다. AI 추론 시장의 성장과 글로벌 빅테크 기업과의 협력 확대가 긍정적인 요인으로 평가되는...",
+      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98885",
+      "originallink": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98885",
+      "press": "",
+      "pubDate": "2026-12-26T00:00:00+09:00",
+      "date": "2026-12-26",
+      "companies": [
+        "하나증권"
+      ]
+    },
+    {
+      "title": "월급 200만원 받던 93년생 간호사…4년 만에 자산 27억 일군 비결",
+      "description": "25일 관련 업계에 따르면 재테크 서적 '월 200 받던 93년생 간호사가 4년 만에 27억을 만든 방법'의 저자 부토리(필명)는 최근 유튜브 채널 '현대차증권 TV'에 출연해 자신의 자산 증식 과정을 공개했다. 24세에 응급실...",
+      "link": "https://n.news.naver.com/mnews/article/053/0000064152?sid=101",
+      "originallink": "https://weekly.chosun.com/news/articleView.html?idxno=61071",
+      "press": "조선일보",
+      "pubDate": "2026-12-25T23:25:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "현대차증권"
+      ]
+    },
+    {
+      "title": "[증권가H] 증권가, 내년 코스피 최고 9000 전망 등",
+      "description": "다만 한국투자증권(4700~8300)을 비롯한 여타 대형사들은 대부분 내년도 코스피 고점이 '8000피'에 머물 것으로 내다봤다. 한국투자증권은 \"2027년 목표치 8000은 국내 기업의 주주환원 강화로 배당성향이 20% 이상으로 상향...",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898455",
+      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898455",
+      "press": "",
+      "pubDate": "2026-12-25T23:22:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "한국투자증권",
+        "삼성증권",
+        "KB증권",
+        "키움증권",
+        "신한투자증권",
+        "하나증권",
+        "메리츠증권",
+        "대신증권"
+      ]
+    },
+    {
+      "title": "DTCC 토큰화 서비스, 대상 증권 100종 넘어…미래에셋증권 美법인 등 20곳...",
+      "description": "미래에셋증권의 뉴욕 법인도 이름을 올렸다. 미래에셋증권은 10월 30일 뉴욕 법인이 DTS 이용 계약을 맺었다고 밝히며 담보 활용과 자본 효율 제고 기회를 찾겠다고 했다. 토큰 이전은 같은 블록체인에 등록된 DTC...",
+      "link": "https://www.jemin.com/news/articleView.html?idxno=855200",
+      "originallink": "https://www.jemin.com/news/articleView.html?idxno=855200",
+      "press": "",
+      "pubDate": "2026-12-25T23:16:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "미래에셋증권"
+      ]
+    },
+    {
+      "title": "KB금융, 7개 사업 부문 중심 재편···은행·증권 임원에 6곳 맡겨",
+      "description": "유승창 CIB 부문 총괄과 안석철 자본시장 부문 총괄은 KB증권 업무를 함께 맡는다. 황현선 KB손해보험 서울본부장 상무는 지주로 자리를 옮겨 보험 부문 총괄을 맡는다. 이 외에도 KB금융지주는 사업 부문 간 업무...",
+      "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262768",
+      "originallink": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262768",
+      "press": "",
+      "pubDate": "2026-12-25T23:04:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "KB증권",
+        "하나증권"
+      ]
+    },
+    {
+      "title": "[분석] 4대 금융지주 조직개편, 커지는 지주의 전략·조정 역할",
+      "description": "4대 금융지주(KB·신한·하나·우리)의 2027년도 조직개편에서 지주회사의 역할 확대가 두드러졌다.... ☞금융지주회사=주식 소유를 통해 은행·증권·보험 등 금융회사를 지배하는 것을 주된 사업으로 하는 회사. ☞생산적...",
+      "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262795",
+      "originallink": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262795",
+      "press": "",
+      "pubDate": "2026-12-25T23:02:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "KB증권",
+        "신한투자증권",
+        "하나증권"
+      ]
+    },
+    {
+      "title": "미국 주식 20% 올라도 손해라고?…서학개미 덮친 환율 복병",
+      "description": "iM증권은 내년 연평균 환율을 1280원, KB국민은행은 내년 4분기 평균 환율을 1280원으로 전망했다. 환율이 1230원까지 떨어진다면 1555.8원에 투자한 서학개미는 주가가 20% 올라도 원화 평가금액이 9487만원에 그친다....",
+      "link": "https://www.kbmaeil.com/article/20261225500147",
+      "originallink": "https://www.kbmaeil.com/article/20261225500147",
+      "press": "",
+      "pubDate": "2026-12-25T23:00:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "KB증권",
+        "하나증권"
+      ]
+    },
+    {
+      "title": "[경제톡톡] 새해 코스피 9000시대 다시 열릴까?...AI·반도체 증시 관심...",
+      "description": "한국투자증권은 4700~8300포인트, 삼성증권은 5000~8500포인트를 전망했다. 메리츠증권은 4500~8700포인트, 키움증권은 4300~8100포인트, 신한투자증권은 5000~8000포인트, 하나증권은 4300~8000포인트를 각각 예상했다. 증권사별...",
+      "link": "http://www.sisacast.kr/news/articleView.html?idxno=103659",
+      "originallink": "http://www.sisacast.kr/news/articleView.html?idxno=103659",
+      "press": "",
+      "pubDate": "2026-12-25T22:58:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "한국투자증권",
+        "삼성증권",
+        "KB증권",
+        "키움증권",
+        "신한투자증권",
+        "하나증권",
+        "메리츠증권"
+      ]
+    },
+    {
+      "title": "세레브라스, 칩 수명 1.5~3년을 3~5년으로 늘려 이익률 부풀렸다는 집단...",
+      "description": "세레브라스(Cerebras Systems) 투자자들이 회사를 상대로 증권 집단소송을 냈다. 5월 상장 때 웨이퍼 한... 실리콘 웨이퍼를 여러 조각으로 자르지 않고 웨이퍼 전체를 프로세서 하나로 쓰며, 코어가 최대 90만 개...",
+      "link": "https://www.wikitree.co.kr/articles/1186454",
+      "originallink": "https://www.wikitree.co.kr/articles/1186454",
+      "press": "",
+      "pubDate": "2026-12-25T22:40:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "하나증권"
+      ]
+    },
+    {
+      "title": "\"삼성전자, 주주환원 재원 60조원…기말 배당 5800원 전망\"",
+      "description": "25일 금융투자업계에 따르면 고경범 유안타증권 연구원은 최근 보고서에서 삼성전자의 기말 주당배당금(DPS)을 5800원으로 추정했다. 이에 따른 기말 현금배당 규모는 37조6000억원, 자사주 매입 및 소각 규모는...",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898452",
+      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898452",
+      "press": "",
+      "pubDate": "2026-12-25T22:26:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "유안타증권"
+      ]
+    },
+    {
+      "title": "[인사] 키움증권",
+      "description": "◇ 부장 승진 ▲감사팀 박준영 ▲리스크감리파트 신건영 ▲경영기획팀 황재민 ▲글로벌전략팀 양용석 ▲AIX팀 이주환 ▲경영분석팀 김진상 ▲키움증권USA 방민 ▲재무팀 오훈석 ▲세무파트 성기혁 ▲PR팀 김봉주...",
+      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318589",
+      "originallink": "https://www.straightnews.co.kr/news/articleView.html?idxno=318589",
+      "press": "",
+      "pubDate": "2026-12-25T22:18:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "키움증권"
+      ]
+    },
+    {
+      "title": "이제 ETF도 안 사는 개미들…순매수액 연초 10분의 1로 떨어졌다",
+      "description": "신현용 유안타증권 연구원은 “투자심리가 회복되지 않은 데 더해 현재의 고금리 수준을 감수할 만큼 투자 매력도가 높은 종목이나 업종이 뚜렷하한 게 없다”고 말했다. 투자자들이 적극적으로 위험을 감수할...",
+      "link": "https://n.news.naver.com/mnews/article/009/0005782852?sid=101",
+      "originallink": "https://www.mk.co.kr/article/12243076",
+      "press": "매일경제",
+      "pubDate": "2026-12-25T22:07:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "유안타증권"
+      ]
+    },
+    {
+      "title": "5대 금융, 2027년 조직개편 마무리…자본시장·AX 승부수",
+      "description": "유승창 기업투자금융(CIB)부문 총괄과 안석철 자본시장부문 총괄은 KB증권 업무를 겸직한다. 전효성 자산관리(WM)부문 총괄도 국민은행 업무를 함께 맡는다. 지주 임원의 계열사 업무 겸직을 통해 그룹 내 자본시장과...",
+      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92283",
+      "originallink": "https://www.industrynews.co.kr/news/articleView.html?idxno=92283",
+      "press": "",
+      "pubDate": "2026-12-25T21:36:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "KB증권",
+        "신한투자증권",
+        "하나증권"
+      ]
+    },
+    {
+      "title": "삼성전자에 쏠린 뭉칫돈…29일 이후 어떤 종목이 뜰까",
+      "description": "이경수 하나증권 연구원은 지난 23일 보고서에서 과거 배당락 이후 한 달간 주가 변동성이 큰 종목과 거래대금 상위 종목의 코스피 대비 초과수익률이 각각 8.5%p와 8.3%p에 달했다고 분석했다. 이 연구원은 반도체...",
+      "link": "https://www.kbmaeil.com/article/20261225500141",
+      "originallink": "https://www.kbmaeil.com/article/20261225500141",
+      "press": "",
+      "pubDate": "2026-12-25T21:26:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "하나증권"
+      ]
+    },
+    {
+      "title": "4대 금융지주 내년 조직개편 키워드…포용금융·AI·미래 먹거리",
+      "description": "신설 자본시장파트장에는 경쟁사인 KB증권의 장승호 전무를 상무로 전격 영입했다. 장 상무는 KB금융지주 재무기획부 팀장과 KB증권 디지털혁신본부장, 경영기획본부장 등을 역임한 자본시장 전문가다. KB금융 역시 WM과...",
+      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318585",
+      "originallink": "https://www.straightnews.co.kr/news/articleView.html?idxno=318585",
+      "press": "",
+      "pubDate": "2026-12-25T21:18:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "KB증권",
+        "신한투자증권",
+        "하나증권"
+      ]
+    },
+    {
+      "title": "[정원석의 매크로 리뷰 <50> 2027년 한국 경제 3대 변수] 메모리 정점론...",
+      "description": "BNK투자증권, 키움증권 등도 2027년 2분기부터 D램 등 메모리 가격 하락세가 본격화할 것으로 내다봤다. 2030년까지 메모리 슈퍼사이클이 이어질 것이라는 낙관론이 퇴조하고 있는 것이다. 2│ 글로벌 긴축… AI...",
+      "link": "https://economychosun.com/site/data/html_dir/2026/12/18/2026121800026.html",
+      "originallink": "https://economychosun.com/site/data/html_dir/2026/12/18/2026121800026.html",
+      "press": "조선일보",
+      "pubDate": "2026-12-25T21:14:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "키움증권",
+        "하나증권"
+      ]
+    },
+    {
+      "title": "[주식 클래스 <11>] 역대 최대 실적에도 반 토막 난 엔터주, 2027년은 ‘...",
+      "description": "이코노미조선=임수진 키움증권 엔터·레저·미디어 담당 애널리스트 | 2026년 엔터테인먼트 업종은 기묘한 한 해를 보냈다. BTS가 완전체로 돌아와 전 세계 스타디움을 돌았고, 하이브·SM·JYP·YG 등 엔터 4사의 1...",
+      "link": "https://economychosun.com/site/data/html_dir/2026/12/18/2026121800048.html",
+      "originallink": "https://economychosun.com/site/data/html_dir/2026/12/18/2026121800048.html",
+      "press": "조선일보",
+      "pubDate": "2026-12-25T21:14:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "키움증권",
+        "하나증권"
+      ]
+    },
+    {
+      "title": "NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란",
+      "description": "NHN클라우드 공식 뉴스룸과 브로슈어에 따르면 KB금융그룹(KB국민은행·KB증권·KB손해보험·KB국민카드·KB캐피탈·KB저축은행 등 계열사 전용 클라우드), 신한투자증권(차세대 ICT 시스템), 신한EZ손해보험(차세대 IT 시스템)...",
+      "link": "https://n.news.naver.com/mnews/article/092/0002450956?sid=105",
+      "originallink": "https://zdnet.co.kr/view/?no=20261225205751",
+      "press": "",
+      "pubDate": "2026-12-25T21:13:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "KB증권",
+        "신한투자증권"
+      ]
+    },
+    {
+      "title": "자사주 매입 100조 시대…85%는 삼전닉스 [데이터로 보는 세상]",
+      "description": "삼성증권에 따르면 올해 12월 9일까지 상장사 자사주 매입 금액(공시 기준)은 104조1000억원으로 지난해 5.1배에 달했다. 공시 건수도 439건에서 663건으로 늘었다. 금액과 건수 모두 2016년 집계를 시작한 이후...",
+      "link": "https://n.news.naver.com/mnews/article/024/0000110603?sid=102",
+      "originallink": "https://www.mk.co.kr/article/12237878",
+      "press": "매일경제",
+      "pubDate": "2026-12-25T21:01:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "삼성증권"
+      ]
+    },
+    {
+      "title": "67% 폭락한 비트코인, 내년엔?…'금리·AI'에 달렸다",
+      "description": "한화투자증권에 따르면 최근 1년간 비트코인은 46.2% 내렸고 이더리움(-48.6%), 솔라나(-52.2%), 엑스알피(-58.6%)는 이보다 더 떨어졌다. 거래는 미국 밖 거래소로 몰리고 있다. 17개 거래소의 실물연계자산(RWA) 무기한 선물...",
+      "link": "https://n.news.naver.com/mnews/article/215/0001277529?sid=101",
+      "originallink": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240171&t=NN",
+      "press": "한국경제TV",
+      "pubDate": "2026-12-25T21:00:00+09:00",
+      "date": "2026-12-25",
+      "companies": [
+        "한화투자증권",
+        "유안타증권"
+      ]
+    },
     {
       "title": "월급 200만원 간호사 27억 자산 형성…부토리, 아파트 4채 매수한 재테크...",
       "description": "(사진=현대차증권 TV 영상 캡처) 월급 200만원대 간호사가 4년 만에 아파트 4채를 매수했다. 부토리가 공개한... ○ 유럽에서 산 명품 가방 하나가 바꾼 인생 소비에 대한 생각이 본격적으로 달라진 계기는 26세 무렵 떠난...",
       "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309444",
       "originallink": "https://www.topstarnews.net/news/articleView.html?idxno=16309444",
       "press": "",
-      "pubDate": "2026-12-25T20:38:00+09:00",
+      "pubDate": "2026-12-25T11:38:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "하나증권",
@@ -23,7 +518,7 @@
       "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143150",
       "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=143150",
       "press": "",
-      "pubDate": "2026-12-25T20:08:00+09:00",
+      "pubDate": "2026-12-25T11:08:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "KB증권"
@@ -35,7 +530,7 @@
       "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143149",
       "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=143149",
       "press": "",
-      "pubDate": "2026-12-25T20:06:00+09:00",
+      "pubDate": "2026-12-25T11:06:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "KB증권",
@@ -48,7 +543,7 @@
       "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143148",
       "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=143148",
       "press": "",
-      "pubDate": "2026-12-25T20:02:00+09:00",
+      "pubDate": "2026-12-25T11:02:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "KB증권"
@@ -60,7 +555,7 @@
       "link": "https://n.news.naver.com/mnews/article/666/0000138218?sid=103",
       "originallink": "https://www.kyeonggi.com/article/20261211580388",
       "press": "",
-      "pubDate": "2026-12-25T20:02:00+09:00",
+      "pubDate": "2026-12-25T11:02:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "하나증권"
@@ -72,7 +567,7 @@
       "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143146",
       "originallink": "https://www.e-science.co.kr/news/articleView.html?idxno=143146",
       "press": "",
-      "pubDate": "2026-12-25T19:56:00+09:00",
+      "pubDate": "2026-12-25T10:56:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "키움증권"
@@ -84,7 +579,7 @@
       "link": "https://www.econovill.com/news/articleView.html?idxno=760877",
       "originallink": "https://www.econovill.com/news/articleView.html?idxno=760877",
       "press": "",
-      "pubDate": "2026-12-25T19:48:00+09:00",
+      "pubDate": "2026-12-25T10:48:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "KB증권",
@@ -97,7 +592,7 @@
       "link": "https://www.econovill.com/news/articleView.html?idxno=760871",
       "originallink": "https://www.econovill.com/news/articleView.html?idxno=760871",
       "press": "",
-      "pubDate": "2026-12-25T19:48:00+09:00",
+      "pubDate": "2026-12-25T10:48:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "KB증권",
@@ -110,7 +605,7 @@
       "link": "https://n.news.naver.com/mnews/article/016/0002741722?sid=101",
       "originallink": "https://biz.heraldcorp.com/article/10980186?ref=naver",
       "press": "헤럴드경제",
-      "pubDate": "2026-12-25T19:40:00+09:00",
+      "pubDate": "2026-12-25T10:40:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "하나증권",
@@ -123,7 +618,7 @@
       "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517945",
       "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517945",
       "press": "",
-      "pubDate": "2026-12-25T19:20:00+09:00",
+      "pubDate": "2026-12-25T10:20:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "미래에셋증권",
@@ -138,7 +633,7 @@
       "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517944",
       "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517944",
       "press": "",
-      "pubDate": "2026-12-25T19:12:00+09:00",
+      "pubDate": "2026-12-25T10:12:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "한화투자증권"
@@ -150,7 +645,7 @@
       "link": "https://n.news.naver.com/mnews/article/009/0005782839?sid=102",
       "originallink": "https://www.mk.co.kr/article/12243055",
       "press": "매일경제",
-      "pubDate": "2026-12-25T18:17:00+09:00",
+      "pubDate": "2026-12-25T09:17:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "현대차증권"
@@ -162,7 +657,7 @@
       "link": "https://n.news.naver.com/mnews/article/014/0005624675?sid=101",
       "originallink": "https://www.fnnews.com/news/202612251810321608",
       "press": "파이낸셜뉴스",
-      "pubDate": "2026-12-25T18:13:00+09:00",
+      "pubDate": "2026-12-25T09:13:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "KB증권",
@@ -175,7 +670,7 @@
       "link": "https://n.news.naver.com/mnews/article/015/0005369860?sid=105",
       "originallink": "https://www.hankyung.com/article/2026122524191",
       "press": "한국경제",
-      "pubDate": "2026-12-25T18:12:00+09:00",
+      "pubDate": "2026-12-25T09:12:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "미래에셋증권",
@@ -193,7 +688,7 @@
       "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517939",
       "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517939",
       "press": "",
-      "pubDate": "2026-12-25T18:10:00+09:00",
+      "pubDate": "2026-12-25T09:10:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "한화투자증권"
@@ -205,7 +700,7 @@
       "link": "https://n.news.naver.com/mnews/article/277/0005861046?sid=101",
       "originallink": "https://view.asiae.co.kr/article/2026122411135747930",
       "press": "아시아경제",
-      "pubDate": "2026-12-25T18:07:00+09:00",
+      "pubDate": "2026-12-25T09:07:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "키움증권"
@@ -217,7 +712,7 @@
       "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517938",
       "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517938",
       "press": "",
-      "pubDate": "2026-12-25T18:04:00+09:00",
+      "pubDate": "2026-12-25T09:04:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "한화투자증권",
@@ -230,7 +725,7 @@
       "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517937",
       "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517937",
       "press": "",
-      "pubDate": "2026-12-25T18:00:00+09:00",
+      "pubDate": "2026-12-25T09:00:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "한화투자증권"
@@ -242,7 +737,7 @@
       "link": "https://n.news.naver.com/mnews/article/215/0001277521?sid=101",
       "originallink": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612250065&t=NN",
       "press": "한국경제TV",
-      "pubDate": "2026-12-25T17:57:00+09:00",
+      "pubDate": "2026-12-25T08:57:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "현대차증권"
@@ -254,7 +749,7 @@
       "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517936",
       "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517936",
       "press": "",
-      "pubDate": "2026-12-25T17:50:00+09:00",
+      "pubDate": "2026-12-25T08:50:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "한화투자증권",
@@ -267,7 +762,7 @@
       "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517935",
       "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517935",
       "press": "",
-      "pubDate": "2026-12-25T17:46:00+09:00",
+      "pubDate": "2026-12-25T08:46:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "하나증권",
@@ -281,7 +776,7 @@
       "link": "https://n.news.naver.com/mnews/article/009/0005782829?sid=105",
       "originallink": "https://www.mk.co.kr/article/12243042",
       "press": "매일경제",
-      "pubDate": "2026-12-25T17:35:00+09:00",
+      "pubDate": "2026-12-25T08:35:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "삼성증권"
@@ -293,7 +788,7 @@
       "link": "https://n.news.naver.com/mnews/article/015/0005369799?sid=101",
       "originallink": "https://www.hankyung.com/article/2026122523481",
       "press": "한국경제",
-      "pubDate": "2026-12-25T17:34:00+09:00",
+      "pubDate": "2026-12-25T08:34:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "KB증권",
@@ -308,7 +803,7 @@
       "link": "https://n.news.naver.com/mnews/article/015/0005369798?sid=101",
       "originallink": "https://www.hankyung.com/article/2026122523741",
       "press": "한국경제",
-      "pubDate": "2026-12-25T17:32:00+09:00",
+      "pubDate": "2026-12-25T08:32:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "신영증권"
@@ -320,7 +815,7 @@
       "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670679",
       "originallink": "https://www.kfenews.co.kr/news/articleView.html?idxno=670679",
       "press": "",
-      "pubDate": "2026-12-25T17:30:00+09:00",
+      "pubDate": "2026-12-25T08:30:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "KB증권",
@@ -333,7 +828,7 @@
       "link": "https://n.news.naver.com/mnews/article/014/0005624669?sid=104",
       "originallink": "https://www.fnnews.com/news/202612251706302916",
       "press": "파이낸셜뉴스",
-      "pubDate": "2026-12-25T17:23:00+09:00",
+      "pubDate": "2026-12-25T08:23:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "하나증권"
@@ -345,7 +840,7 @@
       "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517925",
       "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517925",
       "press": "",
-      "pubDate": "2026-12-25T17:22:00+09:00",
+      "pubDate": "2026-12-25T08:22:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "한화투자증권"
@@ -357,7 +852,7 @@
       "link": "https://n.news.naver.com/mnews/article/009/0005782794?sid=101",
       "originallink": "https://www.mk.co.kr/article/12242996",
       "press": "매일경제",
-      "pubDate": "2026-12-25T17:16:00+09:00",
+      "pubDate": "2026-12-25T08:16:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "KB증권",
@@ -371,7 +866,7 @@
       "link": "http://www.ttlnews.com/news/articleView.html?idxno=3175800",
       "originallink": "http://www.ttlnews.com/news/articleView.html?idxno=3175800",
       "press": "",
-      "pubDate": "2026-12-25T17:16:00+09:00",
+      "pubDate": "2026-12-25T08:16:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "KB증권"
@@ -383,7 +878,7 @@
       "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517923",
       "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517923",
       "press": "",
-      "pubDate": "2026-12-25T17:14:00+09:00",
+      "pubDate": "2026-12-25T08:14:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "미래에셋증권"
@@ -395,7 +890,7 @@
       "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670666",
       "originallink": "https://www.kfenews.co.kr/news/articleView.html?idxno=670666",
       "press": "",
-      "pubDate": "2026-12-25T17:14:00+09:00",
+      "pubDate": "2026-12-25T08:14:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "미래에셋증권",
@@ -413,7 +908,7 @@
       "link": "https://n.news.naver.com/mnews/article/009/0005782759?sid=101",
       "originallink": "https://www.mk.co.kr/article/12242958",
       "press": "매일경제",
-      "pubDate": "2026-12-25T17:10:00+09:00",
+      "pubDate": "2026-12-25T08:10:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "대신증권"
@@ -425,7 +920,7 @@
       "link": "https://n.news.naver.com/mnews/article/009/0005782760?sid=101",
       "originallink": "https://www.mk.co.kr/article/12242959",
       "press": "매일경제",
-      "pubDate": "2026-12-25T17:10:00+09:00",
+      "pubDate": "2026-12-25T08:10:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "유안타증권"
@@ -437,7 +932,7 @@
       "link": "https://www.the-today.com/news/articleView.html?idxno=95726",
       "originallink": "https://www.the-today.com/news/articleView.html?idxno=95726",
       "press": "",
-      "pubDate": "2026-12-25T17:08:00+09:00",
+      "pubDate": "2026-12-25T08:08:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "한국투자증권"
@@ -449,7 +944,7 @@
       "link": "https://n.news.naver.com/mnews/article/081/0003712417?sid=101",
       "originallink": "https://www.seoul.co.kr/news/economy/securities/2026/12/25/20261225500147?wlog_tag3=naver",
       "press": "서울신문",
-      "pubDate": "2026-12-25T17:04:00+09:00",
+      "pubDate": "2026-12-25T08:04:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "KB증권",
@@ -462,7 +957,7 @@
       "link": "https://www.jemin.com/news/articleView.html?idxno=855163",
       "originallink": "https://www.jemin.com/news/articleView.html?idxno=855163",
       "press": "",
-      "pubDate": "2026-12-25T16:58:00+09:00",
+      "pubDate": "2026-12-25T07:58:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "하나증권"
@@ -474,7 +969,7 @@
       "link": "https://www.tokenpost.kr/news/insights/460225",
       "originallink": "https://www.tokenpost.kr/news/insights/460225",
       "press": "",
-      "pubDate": "2026-12-25T16:54:00+09:00",
+      "pubDate": "2026-12-25T07:54:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "하나증권"
@@ -486,7 +981,7 @@
       "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322711",
       "originallink": "https://www.wolyo.co.kr/news/articleView.html?idxno=322711",
       "press": "",
-      "pubDate": "2026-12-25T16:50:00+09:00",
+      "pubDate": "2026-12-25T07:50:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "하나증권"
@@ -498,7 +993,7 @@
       "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029733",
       "originallink": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029733",
       "press": "",
-      "pubDate": "2026-12-25T16:48:00+09:00",
+      "pubDate": "2026-12-25T07:48:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "KB증권"
@@ -510,7 +1005,7 @@
       "link": "http://www.newsbrite.net/news/articleView.html?idxno=202315",
       "originallink": "http://www.newsbrite.net/news/articleView.html?idxno=202315",
       "press": "",
-      "pubDate": "2026-12-25T16:44:00+09:00",
+      "pubDate": "2026-12-25T07:44:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "키움증권",
@@ -524,7 +1019,7 @@
       "link": "https://n.news.naver.com/mnews/article/028/0002838578?sid=101",
       "originallink": "https://www.hani.co.kr/arti/economy/economy_general/1293707.html",
       "press": "한겨레",
-      "pubDate": "2026-12-25T16:32:00+09:00",
+      "pubDate": "2026-12-25T07:32:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "신영증권"
@@ -536,7 +1031,7 @@
       "link": "https://n.news.naver.com/mnews/article/011/0004696595?sid=101",
       "originallink": "https://www.sedaily.com/article/20131088?ref=naver",
       "press": "서울경제",
-      "pubDate": "2026-12-25T16:28:00+09:00",
+      "pubDate": "2026-12-25T07:28:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "하나증권",
@@ -549,7 +1044,7 @@
       "link": "https://n.news.naver.com/mnews/article/015/0005369769?sid=101",
       "originallink": "https://www.hankyung.com/article/202612252228i",
       "press": "한국경제",
-      "pubDate": "2026-12-25T16:23:00+09:00",
+      "pubDate": "2026-12-25T07:23:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "하나증권"
@@ -561,7 +1056,7 @@
       "link": "https://n.news.naver.com/mnews/article/011/0004696591?sid=101",
       "originallink": "https://www.sedaily.com/article/20131057?ref=naver",
       "press": "서울경제",
-      "pubDate": "2026-12-25T16:01:00+09:00",
+      "pubDate": "2026-12-25T07:01:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "KB증권",
@@ -575,7 +1070,7 @@
       "link": "https://n.news.naver.com/mnews/article/011/0004696590?sid=101",
       "originallink": "https://www.sedaily.com/article/20131046?ref=naver",
       "press": "서울경제",
-      "pubDate": "2026-12-25T16:01:00+09:00",
+      "pubDate": "2026-12-25T07:01:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "KB증권",
@@ -588,7 +1083,7 @@
       "link": "https://n.news.naver.com/mnews/article/016/0002741690?sid=101",
       "originallink": "https://biz.heraldcorp.com/article/10980314?ref=naver",
       "press": "헤럴드경제",
-      "pubDate": "2026-12-25T16:01:00+09:00",
+      "pubDate": "2026-12-25T07:01:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "하나증권"
@@ -600,7 +1095,7 @@
       "link": "https://n.news.naver.com/mnews/article/022/0004185885?sid=101",
       "originallink": "https://www.segye.com/newsView/20261225504475?OutUrl=naver",
       "press": "세계일보",
-      "pubDate": "2026-12-25T15:44:00+09:00",
+      "pubDate": "2026-12-25T06:44:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "한국투자증권",
@@ -621,7 +1116,7 @@
       "link": "https://n.news.naver.com/mnews/article/025/0003575235?sid=101",
       "originallink": "https://www.joongang.co.kr/article/25490827",
       "press": "중앙일보",
-      "pubDate": "2026-12-25T15:39:00+09:00",
+      "pubDate": "2026-12-25T06:39:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "키움증권"
@@ -633,7 +1128,7 @@
       "link": "http://www.bizwnews.com/news/articleView.html?idxno=155951",
       "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=155951",
       "press": "",
-      "pubDate": "2026-12-25T15:34:00+09:00",
+      "pubDate": "2026-12-25T06:34:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "한국투자증권"
@@ -645,7 +1140,7 @@
       "link": "https://n.news.naver.com/mnews/article/009/0005782710?sid=101",
       "originallink": "https://www.mk.co.kr/article/12242877",
       "press": "매일경제",
-      "pubDate": "2026-12-25T15:31:00+09:00",
+      "pubDate": "2026-12-25T06:31:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "삼성증권"
@@ -657,7 +1152,7 @@
       "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=411044",
       "originallink": "https://www.todaykorea.co.kr/news/articleView.html?idxno=411044",
       "press": "",
-      "pubDate": "2026-12-25T15:12:00+09:00",
+      "pubDate": "2026-12-25T06:12:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "키움증권"
@@ -669,7 +1164,7 @@
       "link": "http://www.queen.co.kr/news/articleView.html?idxno=468550",
       "originallink": "http://www.queen.co.kr/news/articleView.html?idxno=468550",
       "press": "",
-      "pubDate": "2026-12-25T15:06:00+09:00",
+      "pubDate": "2026-12-25T06:06:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "메리츠증권"
@@ -681,7 +1176,7 @@
       "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=411039",
       "originallink": "https://www.todaykorea.co.kr/news/articleView.html?idxno=411039",
       "press": "",
-      "pubDate": "2026-12-25T15:04:00+09:00",
+      "pubDate": "2026-12-25T06:04:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "KB증권"
@@ -693,7 +1188,7 @@
       "link": "https://www.news2day.co.kr/article/20261222500107",
       "originallink": "https://www.news2day.co.kr/article/20261222500107",
       "press": "",
-      "pubDate": "2026-12-25T15:02:00+09:00",
+      "pubDate": "2026-12-25T06:02:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "신한투자증권"
@@ -705,7 +1200,7 @@
       "link": "https://n.news.naver.com/mnews/article/015/0005369757?sid=101",
       "originallink": "https://www.hankyung.com/article/2026122373096",
       "press": "한국경제",
-      "pubDate": "2026-12-25T15:01:00+09:00",
+      "pubDate": "2026-12-25T06:01:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "미래에셋증권",
@@ -719,7 +1214,7 @@
       "link": "https://n.news.naver.com/mnews/article/030/0003500738?sid=101",
       "originallink": "https://www.etnews.com/20261225000020",
       "press": "전자신문",
-      "pubDate": "2026-12-25T15:01:00+09:00",
+      "pubDate": "2026-12-25T06:01:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "KB증권",
@@ -732,7 +1227,7 @@
       "link": "https://n.news.naver.com/mnews/article/009/0005782690?sid=101",
       "originallink": "https://www.mk.co.kr/article/12242823",
       "press": "매일경제",
-      "pubDate": "2026-12-25T14:48:00+09:00",
+      "pubDate": "2026-12-25T05:48:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "한국투자증권"
@@ -744,7 +1239,7 @@
       "link": "https://n.news.naver.com/mnews/article/020/0003772522?sid=101",
       "originallink": "https://www.donga.com/news/Economy/article/all/20261225/135266178/1",
       "press": "동아일보",
-      "pubDate": "2026-12-25T14:30:00+09:00",
+      "pubDate": "2026-12-25T05:30:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "신한투자증권"
@@ -756,7 +1251,7 @@
       "link": "https://n.news.naver.com/mnews/article/009/0005782670?sid=101",
       "originallink": "https://www.mk.co.kr/article/12242793",
       "press": "매일경제",
-      "pubDate": "2026-12-25T14:16:00+09:00",
+      "pubDate": "2026-12-25T05:16:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "KB증권",
@@ -770,7 +1265,7 @@
       "link": "https://n.news.naver.com/mnews/article/015/0005369742?sid=101",
       "originallink": "https://www.hankyung.com/article/202612163985i",
       "press": "한국경제",
-      "pubDate": "2026-12-25T14:01:00+09:00",
+      "pubDate": "2026-12-25T05:01:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "메리츠증권"
@@ -782,7 +1277,7 @@
       "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438885",
       "originallink": "https://daily.hankooki.com/news/articleView.html?idxno=1438885",
       "press": "",
-      "pubDate": "2026-12-25T14:00:00+09:00",
+      "pubDate": "2026-12-25T05:00:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "미래에셋증권",
@@ -800,7 +1295,7 @@
       "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099279",
       "originallink": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099279",
       "press": "",
-      "pubDate": "2026-12-25T13:54:00+09:00",
+      "pubDate": "2026-12-25T04:54:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "NH투자증권",
@@ -813,7 +1308,7 @@
       "link": "https://n.news.naver.com/mnews/article/020/0003772514?sid=101",
       "originallink": "https://www.donga.com/news/Economy/article/all/20261225/135252939/1",
       "press": "동아일보",
-      "pubDate": "2026-12-25T13:52:00+09:00",
+      "pubDate": "2026-12-25T04:52:00+00:00",
       "date": "2026-12-25",
       "companies": [
         "NH투자증권",
